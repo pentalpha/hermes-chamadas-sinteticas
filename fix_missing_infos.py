@@ -254,18 +254,12 @@ if __name__ == "__main__":
             r['index'] = i
         
         json.dump(roteirizados, open(output_file, 'w'), indent=4, ensure_ascii=False)
-
-    '''passed_list = sorted([x for x in similarities_calculated if x['score'] >= MIN_SCORE], 
-                         key=lambda x: x['score'], reverse=False)
-    failed_list = sorted([x for x in similarities_calculated if x['score'] < MIN_SCORE], 
-                         key=lambda x: x['score'], reverse=True)
-    #get 20 closest over threshold and 20 closest under threshold
-    sample_list = list(reversed(passed_list[:60])) + failed_list[:60]'''
+    
     global closest_df
-    #closest_df = pd.DataFrame(sample_list)
     similarities_calculated.sort(key = lambda d: d['delta_score'])
     closest_df = pd.DataFrame(similarities_calculated)
     print(closest_df)
+    
     #create xlsx folder
     with pd.ExcelWriter('similarities_fuzzy_partial_ratio_aln.xlsx') as writer:
         closest_df.to_excel(writer, sheet_name='Sheet_name_1')

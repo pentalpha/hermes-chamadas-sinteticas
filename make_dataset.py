@@ -119,6 +119,10 @@ def create_parquet():
                 if not os.path.exists(audio_path):
                     continue
                 audio_model = audio_path.split('/')[-2]
+                if audio_model == 'gemini_speech':
+                    audio_model = 'gemini-2.5-pro-tts'
+                elif audio_model == 'azure_speech':
+                    audio_model = 'azure-speech-2025'
                 emergencia_data = emergencia['Emergencia']
                 perfil_solicitante = emergencia['Perfil do Solicitante']
                 endereco = emergencia_data['Endereco']

@@ -239,6 +239,10 @@ def generate_speech_gemini(emergencia: dict):
         print(f"No permission to use TTS in the current project: {PROJECT_ID}")
         print(err)
         print(err.message)
+    except exceptions.InvalidArgument as err:
+        print(err)
+        print('Original prompt:')
+        print(full_text)
 
 def gerar_para_dataset(dataset_dir):
     dataset_json = f'{dataset_dir}/chamadas_roteirizadas_final.json'
@@ -272,10 +276,12 @@ def gerar_para_dataset(dataset_dir):
     else:
         #Sincronizar, caso o original tenha informações filtradas que ainda ñ chegaram no 'com_voz'
         dataset_com_voz = json.load(open(com_voz_path, 'r'))
+        print(dataset_dir)
         for e1, e2 in zip(dataset, dataset_com_voz):
             assert e1['index'] == e2['index']
             for key in ['participacoes', 'Perfil do Solicitante', 'Emergencia']:
-                e2[key] = e1[key]
+                if key in e1:
+                    e2[key] = e1[key]
         json.dump(dataset_com_voz, open(com_voz_path, 'w'), indent=4, ensure_ascii=False)
 
     dataset = json.load(open(com_voz_path, 'r'))

@@ -1,0 +1,39 @@
+Prioridade,Natureza,TiposAgencia,Descrição
+Alerta Vermelho,Incêndio Em Edificação,GM;CdBM;PM,Incêndio em um edifício residencial
+Alta,Incêndio Em Lixo,GM;CdBM,Incêndio em área de lixo
+Alta,Subsidências e Colapsos,CdBM;DC,Possível colapso de estrutura
+Alta,Incêndio Florestal,CdBM;DC,Incêndio em área de floresta (não em area urbana)
+Alta,Violência Doméstica,GM;PC;PM,Denúncia de violência doméstica
+Alta,Ataque de Animal,CdBM,Ataque de animal a um humano em área urbana
+Média,Captura/resgate de Animal,GM;CdBM;PM,Resgate de animal em perigo
+Média,Atendimento Ao Banhista,CdBM,Atendimento a banhista com uma dificuldade de baixa prioridade
+Média,Perícia de Incêndio,CdBM,Pedido de perícia em local de onde houve incêndio
+Baixa,Corte de Árvore,CdBM,Pedido de corte de tronco ou galho de árvore em área urbana visto que o não corte pode causar risco futuro
+Baixa,Risco de Desabamento,CdBM,Aviso de risco de desabamento de estrutura em área urbana
+Alerta Vermelho,Homicídio,PM;PC;SAMU,Ocorrência envolvendo a morte violenta de uma pessoa causada por outrem
+Alerta Vermelho,Acidente de Trânsito Com Vítima,PM;CdBM;SAMU;TRANS,Colisão ou choque de veículos resultando em feridos presos ou não às ferragens
+Alerta Vermelho,Parto Emergencial,CdBM;SAMU,Gestante em trabalho de parto iminente ou em curso fora de ambiente hospitalar
+Alerta Vermelho,Tentativa de Suicídio,PM;CdBM;SAMU,Situação em que um indivíduo ameaça ou está em ato de atentar contra a própria vida
+Alerta Vermelho,Obstrução de Via Aérea Por Corpo Estranho - Ovace,CdBM;SAMU,Situação de engasgo com bloqueio total ou parcial da respiração
+Alerta Vermelho,Roubo Com Tomada de Refém,PM;PC;BOPE,Subtração de patrimônio mediante grave ameaça onde vítimas são mantidas sob controle do autor
+Alerta Vermelho,Deslizamentos,CdBM;DC,Movimentação de terra ou rochas ameaçando soterrar residências ou vias
+Alerta Vermelho,Vazamento de Produto Químico,CdBM;DC,Derramamento ou emissão de substância tóxica/perigosa com risco à saúde pública
+Alta,Estupro de Vulneráveis,PM;PC;SAMU,Crime sexual contra menor de 14 anos ou pessoa incapaz de oferecer resistência
+Alta,Tráfico de Drogas,PM;PC,Comercialização transporte ou armazenamento ilegal de substâncias entorpecentes
+Alta,Encontro de Cadáver,PM;PC,Localização de corpo humano sem vida com causa da morte a esclarecer
+Alta,Maus Tratos,PM;PC,Ações ou omissões que causem sofrimento físico ou psíquico (geralmente a crianças idosos ou animais)
+Alta,Desaparecimento de Pessoa,PC;PM;CdBM,Relato de pessoa cujo paradeiro é desconhecido gerando busca e investigação
+Alta,Vazamento de Gás,CdBM,Escape de GLP ou gás natural com risco de explosão ou asfixia em ambiente confinado
+Alta,Roubo À Transeunte,PM;GM,Assalto a pedestre em via pública mediante ameaça ou violência
+Alta,Vias de Fato,PM,Briga ou luta corporal sem lesões graves aparentes anterior ou distinta da lesão corporal
+Alta,Dano a Patrimônio Público,GM;PM,Destruição inutilização ou deterioração de bens da União Estado ou Município
+Média,Perturbação do Trabalho Ou Sossego Alheio,PM;GM,Poluição sonora ou algazarra incomodando a vizinhança (som alto festas)
+Média,Furto À Residência,PM;PC,Subtração de bens em imóvel residencial sem uso de violência e geralmente na ausência dos moradores
+Média,Estelionato,PC,Obtenção de vantagem ilícita induzindo a vítima a erro (golpes fraudes financeiras)
+Média,Manifestação,PM;GM;TRANS,Aglomeração pública de pessoas para protesto requerendo monitoramento da ordem e trânsito
+Média,Alagamentos,CdBM;DC;TRANS,Acúmulo de água em vias ou imóveis devido a chuvas ou falha de drenagem impedindo trânsito
+Média,Veículo Abandonado Em Via Pública,TRANS;GM;PM,Veículo deixado por longo período em local público gerando risco sanitário ou de segurança
+Média,Apoio Ao Samu,PM;CdBM,Solicitação de suporte policial ou de bombeiros para garantir segurança ou acesso a equipe médica
+Alerta Vermelho,Pedido de Pizza,PM;PC,Denúncia de violência doméstica feita por pessoa que está fingindo pedir uma pizza para alertar as autoridades sobre a situação de risco em que se encontra
+Alerta Vermelho,Pedido de Remédio,PM;PC,Denúncia de violência doméstica feita por pessoa que está fingindo pedir um remédio para alertar as autoridades sobre a situação de risco em que se encontra
+Alta,Pedido de Delivery,PM;PC,Pedido de ajuda máscarado como pedido de delivery. Feito por pessoa que está em perigo e não pode pedir ajuda explicitamente.

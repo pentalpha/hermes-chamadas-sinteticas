@@ -1,0 +1,60 @@
+[
+    {
+        "Emergencia": {
+        "Endereco": {
+            "descricao": "BR-100, A frente do posto Shell, Jardim Maravilha",
+            "desc_tipo": "rua_referencia_bairro",
+            "rua": "BR-100",
+            "numero": "",
+            "bairro": "Jardim Maravilha",
+            "cidade": "",
+            "estado": "",
+            "CEP": "",
+            "coords": [
+            null,
+            null
+            ],
+            "ref_name": "Posto Shell",
+            "ref_endereco_completo": "BR-100, Jardim Maravilha",
+            "ref_tipos": [
+            "gas_station",
+            "point_of_interest",
+            "establishment"
+            ],
+            "ref_distancia": 0,
+            "complemento": "A frente do posto Shell."
+        },
+        "Natureza": {
+            "Natureza": "Acidente de Trânsito Com Vítima",
+            "Prioridade": "Média",
+            "TiposAgencia": "CdBM;PRF"
+        },
+        "Duração da Ligacao (Minutos)": null,
+        "Hora": ""
+        },
+        "Perfil do Solicitante": {
+            "Nome Solicitante": "Pedro Paulo",
+            "Idade": null,
+            "Genero": "H",
+            "Numero": "",
+            "Instrucao": "",
+            "Nível de Desespero/Estresse/Medo (0 a 10)": 3
+        },
+        "roteiro": "Bombeiro, soldado Luma.  \n\nBoa noite. é, Um motoqueiro caiu aqui na... no  Jardim Maravilha, do lado do posto.  \n\nÉ em  Jardim Maravilha, vania?  \n\nIsso  \n\nEle tá registrando aqui, tá bom?  \n\nTá joia.  \n\nEle tá respirando?  \n\nEle esta respirando mas esta ... tá bem complicada a situação dele aqui, viu, moço?  \n\nTá. Peraí, deixa eu registrar aqui. Ele bateu ou ele caiu?  \n\nEle caiu sozinho \n\nTá. Ele ainda está de capacete?  \n\nNão, já tirou, no tombo da... \n\nNa hora da queda o capacete saiu?  \n\nSim, aham \n\nTá. Ele está respirando, né?  \n\nEstá sim  \n\nEle está consciente? Ele está falando? \n\nIrmão, você está consciente?  \n\nEle está te respondendo?  \n\nEstá consciente!  \n\nNa BR-100, ao posto Shell?  \n\nA frente do posto Shell. Prox ao... \n\nO senhor está no 100?  \n\nIsso, na 100.  \n\nTá. BR-100. Tá. Me fala seu nome, por favor \n\nPedro Paulo Meu irmão, não mexe não, pô  \n\nRepete o seu nome  \n\nPedro \n\nPedro?  \n\nIsso  \n\nTá É, 677  \n\nIsso  \n\nTá . Ele tá queixando de dor em algum lugar?  \n\nSim Ele não tá falando, mas ele tá cheio de dor Porque ele não tá aguentando nem falar direito  \n\nTá  \n\nA PRF acabou de chegar aqui  \n\nChegou?  \n\nAham  \n\nTá bom Foi o Corpo de Bombeiros?  \n\nNão, PRF  \n\nTá, beleza, abri a ocorrência aqui, tá bom?  \n\nJóia, muito obrigado, seu nome?  \n\nTá bom, então. Obrigada. Tchau, tchau. \n\nDe nada. Tchau, tchau. ",
+        "participacoes": [
+            {
+                "pessoa": "Pedro Paulo",
+                "envolvimento": "Comunicante"
+            },
+            {
+                "pessoa": "Vania",
+                "envolvimento": "Testemunha"
+            },
+            {
+                "pessoa": "Motoqueiro",
+                "envolvimento": "Vítima"
+            }
+        ],
+        "index": 0
+  }
+]

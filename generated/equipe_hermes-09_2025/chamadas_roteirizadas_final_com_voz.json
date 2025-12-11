@@ -1,0 +1,2856 @@
+[
+    {
+        "Emergencia": {
+        "Endereco": {
+            "descricao": "BR-100, A frente do posto Shell, Jardim Maravilha",
+            "desc_tipo": "rua_referencia_bairro",
+            "rua": "BR-100",
+            "numero": "",
+            "bairro": "Jardim Maravilha",
+            "cidade": "",
+            "estado": "",
+            "CEP": "",
+            "coords": [
+                null,
+                null
+            ],
+            "ref_name": "Posto Shell",
+            "ref_endereco_completo": "BR-100, Jardim Maravilha",
+            "ref_tipos": [
+                "gas_station",
+                "point_of_interest",
+                "establishment"
+            ],
+            "ref_distancia": 0,
+            "complemento": ""
+        },
+        "Natureza": {
+            "Natureza": "Acidente de Trânsito Com Vítima",
+            "Prioridade": "Média",
+            "TiposAgencia": "CdBM;PRF"
+        },
+        "Duração da Ligacao (Minutos)": null,
+        "Hora": ""
+        },
+        "Perfil do Solicitante": {
+            "Nome Solicitante": "Pedro Paulo",
+            "Idade": null,
+            "Genero": "H",
+            "Numero": "",
+            "Instrucao": "",
+            "Nível de Desespero/Estresse/Medo (0 a 10)": 3
+        },
+        "roteiro": "Bombeiro, soldado Luma.  \n\nBoa noite. é, Um motoqueiro caiu aqui na... no  Jardim Maravilha, do lado do posto.  \n\nÉ em  Jardim Maravilha, vania?  \n\nIsso  \n\nEle tá registrando aqui, tá bom?  \n\nTá joia.  \n\nEle tá respirando?  \n\nEle esta respirando mas esta ... tá bem complicada a situação dele aqui, viu, moço?  \n\nTá. Peraí, deixa eu registrar aqui. Ele bateu ou ele caiu?  \n\nEle caiu sozinho \n\nTá. Ele ainda está de capacete?  \n\nNão, já tirou, no tombo da... \n\nNa hora da queda o capacete saiu?  \n\nSim, aham \n\nTá. Ele está respirando, né?  \n\nEstá sim  \n\nEle está consciente? Ele está falando? \n\nIrmão, você está consciente?  \n\nEle está te respondendo?  \n\nEstá consciente!  \n\nNa BR-100, ao posto Shell?  \n\nA frente do posto Shell. Prox ao... \n\nO senhor está no 100?  \n\nIsso, na 100.  \n\nTá. BR-100. Tá. Me fala seu nome, por favor \n\nPedro Paulo Meu irmão, não mexe não, pô  \n\nRepete o seu nome  \n\nPedro \n\nPedro?  \n\nIsso  \n\nTá É, 677  \n\nIsso  \n\nTá . Ele tá queixando de dor em algum lugar?  \n\nSim Ele não tá falando, mas ele tá cheio de dor Porque ele não tá aguentando nem falar direito  \n\nTá  \n\nA PRF acabou de chegar aqui  \n\nChegou?  \n\nAham  \n\nTá bom Foi o Corpo de Bombeiros?  \n\nNão, PRF  \n\nTá, beleza, abri a ocorrência aqui, tá bom?  \n\nJóia, muito obrigado, seu nome?  \n\nTá bom, então. Obrigada. Tchau, tchau. \n\nDe nada. Tchau, tchau. ",
+        "participacoes": [
+            {
+                "pessoa": "Pedro Paulo",
+                "envolvimento": "Comunicante"
+            },
+            {
+                "pessoa": "Vania",
+                "envolvimento": "Testemunha"
+            },
+            {
+                "pessoa": "Motoqueiro",
+                "envolvimento": "Vítima"
+            }
+        ],
+        "VozSolicitante": "Integrante Hermes 1",
+        "VozOperador": "Integrante Hermes 2",
+        "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/1-acidente_com_moto.wav",
+        "Roteiro Segmentado": [
+            [
+                "Operador",
+                "Bombeiro, soldado Luma."
+            ],
+            [
+                "Solicitante",
+                "Boa noite. é, Um motoqueiro caiu aqui na... no Jardim Maravilha, do lado do posto."
+            ],
+            [
+                "Solicitante",
+                "É em Jardim Maravilha, vania?"
+            ],
+            [
+                "Outra Pessoa",
+                "Isso"
+            ],
+            [
+                "Operador",
+                "Ele tá registrando aqui, tá bom?"
+            ],
+            [
+                "Solicitante",
+                "Tá joia."
+            ],
+            [
+                "Operador",
+                "Ele tá respirando?"
+            ],
+            [
+                "Solicitante",
+                "Ele esta respirando mas esta ... tá bem complicada a situação dele aqui, viu, moço?"
+            ],
+            [
+                "Operador",
+                "Tá. Peraí, deixa eu registrar aqui. Ele bateu ou ele caiu?"
+            ],
+            [
+                "Solicitante",
+                "Ele caiu sozinho"
+            ],
+            [
+                "Operador",
+                "Tá. Ele ainda está de capacete?"
+            ],
+            [
+                "Solicitante",
+                "Não, já tirou, no tombo da..."
+            ],
+            [
+                "Operador",
+                "Na hora da queda o capacete saiu?"
+            ],
+            [
+                "Solicitante",
+                "Sim, aham"
+            ],
+            [
+                "Operador",
+                "Tá. Ele está respirando, né?"
+            ],
+            [
+                "Solicitante",
+                "Está sim"
+            ],
+            [
+                "Operador",
+                "Ele está consciente? Ele está falando?"
+            ],
+            [
+                "Solicitante",
+                "Irmão, você está consciente?"
+            ],
+            [
+                "Operador",
+                "Ele está te respondendo?"
+            ],
+            [
+                "Solicitante",
+                "Está consciente!"
+            ],
+            [
+                "Operador",
+                "Na BR-100, ao posto Shell?"
+            ],
+            [
+                "Solicitante",
+                "A frente do posto Shell. Prox ao..."
+            ],
+            [
+                "Operador",
+                "O senhor está no 100?"
+            ],
+            [
+                "Solicitante",
+                "Isso, na 100."
+            ],
+            [
+                "Operador",
+                "Tá. BR-100. Tá. Me fala seu nome, por favor"
+            ],
+            [
+                "Solicitante",
+                "Pedro Paulo Meu irmão, não mexe não, pô"
+            ],
+            [
+                "Operador",
+                "Repete o seu nome"
+            ],
+            [
+                "Solicitante",
+                "Pedro"
+            ],
+            [
+                "Operador",
+                "Pedro?"
+            ],
+            [
+                "Solicitante",
+                "Isso"
+            ],
+            [
+                "Operador",
+                "Tá É, 677"
+            ],
+            [
+                "Solicitante",
+                "Isso"
+            ],
+            [
+                "Operador",
+                "Tá . Ele tá queixando de dor em algum lugar?"
+            ],
+            [
+                "Solicitante",
+                "Sim Ele não tá falando, mas ele tá cheio de dor Porque ele não tá aguentando nem falar direito"
+            ],
+            [
+                "Operador",
+                "Tá"
+            ],
+            [
+                "Solicitante",
+                "A PRF acabou de chegar aqui"
+            ],
+            [
+                "Operador",
+                "Chegou?"
+            ],
+            [
+                "Solicitante",
+                "Aham"
+            ],
+            [
+                "Operador",
+                "Tá bom Foi o Corpo de Bombeiros?"
+            ],
+            [
+                "Solicitante",
+                "Não, PRF"
+            ],
+            [
+                "Operador",
+                "Tá, beleza, abri a ocorrência aqui, tá bom?"
+            ],
+            [
+                "Solicitante",
+                "Jóia, muito obrigado, seu nome?"
+            ],
+            [
+                "Operador",
+                "Tá bom, então. Obrigada. Tchau, tchau."
+            ],
+            [
+                "Solicitante",
+                "De nada. Tchau, tchau."
+            ]
+        ],
+        "index": 0
+    },
+    {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "QI 5, Padaria Ave Branca, Centro",
+        "desc_tipo": "rua_referencia",
+        "rua": "QI 5",
+        "numero": "",
+        "bairro": "Centro",
+        "cidade": "",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "Padaria Ave Branca",
+        "ref_endereco_completo": "QI 5, Centro",
+        "ref_tipos": [
+          "bakery",
+          "store",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "ref_distancia": 0,
+        "complemento": ""
+      },
+      "Natureza": {
+        "Natureza": "Obstrução de Via Aérea Por Corpo Estranho - Ovace",
+        "Prioridade": "Alta",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Mario Ferreira",
+      "Idade": null,
+      "Genero": "H",
+      "Numero": "final 9797",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 8
+    },
+    "roteiro": "Emergência do Corpo de Bombeiros, boa tarde\n\nAlô, tem um senhor engasgando aqui na QI555 Na padaria Estrela azul\n\nVamos lá, ele tá respirando?\n\nTá respirando muito mal, vem rápido, pelo amor de Deus\n\nTenha calma, vamos lá, primeira coisa\n\nO que eu faço?\n\nEle tá respirando ou não tá?\n\nTá respirando com dificuldade\n\nEle tá em pé?\n\nTá em pé\n\nVocê vai se colocar atrás dele, coloca a sua perna entre as pernas dele Ele fica de lado. Aí você vai levar Você vai fechar uma mão sobre a outra Lá na frente, coloca as duas mãos Faz como se fosse dar um murro Tá vendo o dedão assim, ó Coloca o dedão pra dentro entre as duas mãos Aí você vai colocar 5 centímetros acima do umbigo E vai empurrar pra dentro E jogar pra cabeça Vai fazer uma letra J Vai fazer uma letra J.\n\nNão tá dando certo não, mano\n\nVamos lá, é Atalaia Velha que local?\n\nNão, é Centro, papo\n\nCentro, Centro, peraí, não, Centro, que local? Qual local, irmão? Centro, aonde? Alô? Alô?\n\nCentro, QI-555\n\nQI-5?\n\nEstrela azul,\n\nde Estrela azul é o que? Colégio?\n\nOi\n\nOi\n\né na QI-555 Estrela azul\n\nO que que é a Estrela azul? É colégio?\n\nNão, é padaria\n\nComo é que tá a situação dele? Tá respirando?\n\nEle não tá conseguindo respirar\n\nQual é o seu nome?\n\nTá babando\n\nÔ meu irmãozinho, coloca no viva voz eu faço o que eu tô dizendo, rapaz O homem tá em pé, o senhor continua em pé\n\nO que que eu faço mano?\n\nEle tá em pé Você vai se colocar atrás dele\n\naham\n\nVocê vai colocar a mão na frente da barriga dele As duas, agora você vai fechar Fecha a sua mão direita como se fosse dar uma porrada\n\nEu bato ou empurro?\n\nNão, pega a sua mão esquerda e prende a mão direita Agora você vai trazer e coloca 5 centímetros acima do umbigo dele Agora você empurra pra dentro e joga pra cima Fazendo a letra J, você entendeu o que eu disse?\n\nEmpurra pra dentro?\n\nVocê empurra a mão pra dentro e joga pra cima Em direção ao pescoço Fazendo a letra J, ok?\n\nE a mão continua subindo ou continua na barriga?\n\nVocê empurra pra dentro ao mesmo tempo A hora que você empurrar a mão pra dentro da barriga dele Você vai jogar o seu dedo pra cima Em direção à cabeça Já fez isso? Vamos embora\n\nRespirou chefe? respirou? Mano, manda alguém, pelo amor de Deus, velho\n\nMeu irmãozinho, continua fazendo o que eu te disse\n\nEmpurra e massageia pra cima, né?\n\nNão é massagear não, cara Você vai empurrar a mão com toda a força E joga pra cima e direção a cabeça dele\n\nCom ela na barriga ainda, né?\n\nCom ela, você vai fazer a letra J, cara Vou te explicar novamente Coloca no Viva Voz e ouça Não pergunte, só ouça o que eu tô dizendo Então, coloca a mão Fez o punho como se fosse dar uma porrada Pega a sua mão esquerda e cobre a mão direita Cola na barriga dele A 5 centímetros acima do umbigo Empurra pra dentro E joga o dedo pra cima Em direção a cabeça Ok? Uma letra J Fazendo uma letra J Vambora, vambora Fez o que eu disse?\n\nOi?\n\nFez o que eu disse? A viatura já fez a...\n\nAh, graças a Deus Consegui, chefe\n\nOk, agora vamos lá . Qual é o seu nome? Qual é o seu nome? Qual é o seu nome? Qual é o seu nome? Qual é o seu nome, rapaz?\n\nValeu, chapa.\n\nDesliga não.\n\nQual é o seu nome?\n\nÉ Mario. Peraí, Mario. O bombeiro está chegando aí. Mario. O seu telefone\n\nMario Ferreira\n\nMario Ferreira. O seu telefone final é 9797?\n\nÉ.\n\nQI 555 Estrela azul.\n\nQI5 Padaria Ave Branca irmao\n\nO bombeiro vai chegar aí, pede pra ele te orientar novamente que a próxima vez você vai saber fazer completo, beleza?",
+    "participacoes": [
+      {
+        "pessoa": "Mario Ferreira",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Senhor engasgado",
+        "envolvimento": "Vítima"
+      }
+    ],
+    "index": 1,
+    "VozSolicitante": "Integrante Hermes 1",
+    "VozOperador": "Integrante Hermes 2",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/2-atendimento_ovace.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Emergência do Corpo de Bombeiros, boa tarde"
+      ],
+      [
+        "Solicitante",
+        "Alô, tem um senhor engasgando aqui na QI555 Na padaria Estrela azul"
+      ],
+      [
+        "Operador",
+        "Vamos lá, ele tá respirando?"
+      ],
+      [
+        "Solicitante",
+        "Tá respirando muito mal, vem rápido, pelo amor de Deus"
+      ],
+      [
+        "Operador",
+        "Tenha calma, vamos lá, primeira coisa"
+      ],
+      [
+        "Solicitante",
+        "O que eu faço?"
+      ],
+      [
+        "Operador",
+        "Ele tá respirando ou não tá?"
+      ],
+      [
+        "Solicitante",
+        "Tá respirando com dificuldade"
+      ],
+      [
+        "Operador",
+        "Ele tá em pé?"
+      ],
+      [
+        "Solicitante",
+        "Tá em pé"
+      ],
+      [
+        "Operador",
+        "Você vai se colocar atrás dele, coloca a sua perna entre as pernas dele Ele fica de lado. Aí você vai levar Você vai fechar uma mão sobre a outra Lá na frente, coloca as duas mãos Faz como se fosse dar um murro Tá vendo o dedão assim, ó Coloca o dedão pra dentro entre as duas mãos Aí você vai colocar 5 centímetros acima do umbigo E vai empurrar pra dentro E jogar pra cabeça Vai fazer uma letra J Vai fazer uma letra J."
+      ],
+      [
+        "Solicitante",
+        "Não tá dando certo não, mano"
+      ],
+      [
+        "Operador",
+        "Vamos lá, é Atalaia Velha que local?"
+      ],
+      [
+        "Solicitante",
+        "Não, é Centro, papo"
+      ],
+      [
+        "Operador",
+        "Centro, Centro, peraí, não, Centro, que local? Qual local, irmão? Centro, aonde? Alô? Alô?"
+      ],
+      [
+        "Solicitante",
+        "Centro, QI-555"
+      ],
+      [
+        "Operador",
+        "QI-5?"
+      ],
+      [
+        "Solicitante",
+        "Estrela azul,"
+      ],
+      [
+        "Operador",
+        "de Estrela azul é o que? Colégio?"
+      ],
+      [
+        "Solicitante",
+        "Oi"
+      ],
+      [
+        "Operador",
+        "Oi"
+      ],
+      [
+        "Solicitante",
+        "é na QI-555 Estrela azul"
+      ],
+      [
+        "Operador",
+        "O que que é a Estrela azul? É colégio?"
+      ],
+      [
+        "Solicitante",
+        "Não, é padaria"
+      ],
+      [
+        "Operador",
+        "Como é que tá a situação dele? Tá respirando?"
+      ],
+      [
+        "Solicitante",
+        "Ele não tá conseguindo respirar"
+      ],
+      [
+        "Operador",
+        "Qual é o seu nome?"
+      ],
+      [
+        "Solicitante",
+        "Tá babando"
+      ],
+      [
+        "Operador",
+        "Ô meu irmãozinho, coloca no viva voz eu faço o que eu tô dizendo, rapaz O homem tá em pé, o senhor continua em pé"
+      ],
+      [
+        "Solicitante",
+        "O que que eu faço mano?"
+      ],
+      [
+        "Operador",
+        "Ele tá em pé Você vai se colocar atrás dele"
+      ],
+      [
+        "Solicitante",
+        "aham"
+      ],
+      [
+        "Operador",
+        "Você vai colocar a mão na frente da barriga dele As duas, agora você vai fechar Fecha a sua mão direita como se fosse dar uma porrada"
+      ],
+      [
+        "Solicitante",
+        "Eu bato ou empurro?"
+      ],
+      [
+        "Operador",
+        "Não, pega a sua mão esquerda e prende a mão direita Agora você vai trazer e coloca 5 centímetros acima do umbigo dele Agora você empurra pra dentro e joga pra cima Fazendo a letra J, você entendeu o que eu disse?"
+      ],
+      [
+        "Solicitante",
+        "Empurra pra dentro?"
+      ],
+      [
+        "Operador",
+        "Você empurra a mão pra dentro e joga pra cima Em direção ao pescoço Fazendo a letra J, ok?"
+      ],
+      [
+        "Solicitante",
+        "E a mão continua subindo ou continua na barriga?"
+      ],
+      [
+        "Operador",
+        "Você empurra pra dentro ao mesmo tempo A hora que você empurrar a mão pra dentro da barriga dele Você vai jogar o seu dedo pra cima Em direção à cabeça Já fez isso? Vamos embora"
+      ],
+      [
+        "Solicitante",
+        "Respirou chefe? respirou? Mano, manda alguém, pelo amor de Deus, velho"
+      ],
+      [
+        "Operador",
+        "Meu irmãozinho, continua fazendo o que eu te disse"
+      ],
+      [
+        "Solicitante",
+        "Empurra e massageia pra cima, né?"
+      ],
+      [
+        "Operador",
+        "Não é massagear não, cara Você vai empurrar a mão com toda a força E joga pra cima e direção a cabeça dele"
+      ],
+      [
+        "Solicitante",
+        "Com ela na barriga ainda, né?"
+      ],
+      [
+        "Operador",
+        "Com ela, você vai fazer a letra J, cara Vou te explicar novamente Coloca no Viva Voz e ouça Não pergunte, só ouça o que eu tô dizendo Então, coloca a mão Fez o punho como se fosse dar uma porrada Pega a sua mão esquerda e cobre a mão direita Cola na barriga dele A 5 centímetros acima do umbigo Empurra pra dentro E joga o dedo pra cima Em direção a cabeça Ok? Uma letra J Fazendo a letra J Vambora, vambora Fez o que eu disse?"
+      ],
+      [
+        "Solicitante",
+        "Oi?"
+      ],
+      [
+        "Operador",
+        "Fez o que eu disse? A viatura já fez a..."
+      ],
+      [
+        "Solicitante",
+        "Ah, graças a Deus Consegui, chefe"
+      ],
+      [
+        "Operador",
+        "Ok, agora vamos lá . Qual é o seu nome? Qual é o seu nome? Qual é o seu nome? Qual é o seu nome? Qual é o seu nome, rapaz?"
+      ],
+      [
+        "Solicitante",
+        "Valeu, chapa."
+      ],
+      [
+        "Operador",
+        "Desliga não."
+      ],
+      [
+        "Operador",
+        "Qual é o seu nome?"
+      ],
+      [
+        "Solicitante",
+        "É Mario. Peraí, Mario. O bombeiro está chegando aí. Mario. O seu telefone"
+      ],
+      [
+        "Solicitante",
+        "Mario Ferreira"
+      ],
+      [
+        "Operador",
+        "Mario Ferreira. O seu telefone final é 9797?"
+      ],
+      [
+        "Solicitante",
+        "É."
+      ],
+      [
+        "Operador",
+        "QI 555 Estrela azul."
+      ],
+      [
+        "Solicitante",
+        "QI5 Padaria Ave Branca irmao"
+      ],
+      [
+        "Operador",
+        "O bombeiro vai chegar aí, pede pra ele te orientar novamente que a próxima vez você vai saber fazer completo, beleza?"
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "Rodovia 267, Km 2, No Pão com Manteiga",
+        "desc_tipo": "rua_referencia",
+        "rua": "Rodovia 267",
+        "numero": "",
+        "bairro": "",
+        "cidade": "Parapuru",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "Pão com Manteiga",
+        "ref_endereco_completo": "Rodovia 267, Km 2",
+        "ref_tipos": [
+          "establishment",
+          "point_of_interest"
+        ],
+        "ref_distancia": 0,
+        "complemento": "Km 2"
+      },
+      "Natureza": {
+        "Natureza": "Atropelamento",
+        "Prioridade": "Alta",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "",
+      "Idade": null,
+      "Genero": "F",
+      "Numero": "",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 4
+    },
+    "roteiro": "Corpo de bombeiros (bem baixinho)\n\nBoa tarde, tudo bem? Deixa eu te falar uma coisa, Teve um acidente aqui no 267, No Pão com Manteiga, No quilômetro 2, O rapaz tá aqui, Ele machucou a testa, Tá bem machucada A testa dele, Eu acho que Ele não sabe nem dizer, O que bateu nele, como que bateu nele, Ele tá aqui na beira da pista, Com a testa toda rachada.\n\nTá, mas a senhora sabe dizer se foi atropelamento, se foi queda?\n\nFoi atropelamento, isso, ele fala que foi atropelamento. O carro pegou, ele estava no meio da pista de bicicleta e o carro pegou ele cheio.\n\nUm pouquinho, deixa eu ver se já tem a aberta aqui. É perto do Clube Solaris?\n\nIsso.\n\nA viatura já está deslocando, senhora, deixa eu ver aqui. O pessoal já está deslocando para atender, porque o pessoal saiu de Parapuru para atender você. Ta bom?\n\nAh, tá bom então\n\n...ele deve ta chegando ai\n\nTá\n\nObrigada. Tchau.\n\nTchau",
+    "participacoes": [
+      {
+        "pessoa": "Senhora",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Rapaz (Ciclista)",
+        "envolvimento": "Vítima"
+      }
+    ],
+    "index": 2,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/3-atropelamento_pessoa.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Corpo de bombeiros (bem baixinho)"
+      ],
+      [
+        "Solicitante",
+        "Boa tarde, tudo bem? Deixa eu te falar uma coisa, Teve um acidente aqui no 267, No Pão com Manteiga, No quilômetro 2, O rapaz tá aqui, Ele machucou a testa, Tá bem machucada A testa dele, Eu acho que Ele não sabe nem dizer, O que bateu nele, como que bateu nele, Ele tá aqui na beira da pista, Com a testa toda rachada."
+      ],
+      [
+        "Operador",
+        "Tá, mas a senhora sabe dizer se foi atropelamento, se foi queda?"
+      ],
+      [
+        "Solicitante",
+        "Foi atropelamento, isso, ele fala que foi atropelamento. O carro pegou, ele estava no meio da pista de bicicleta e o carro pegou ele cheio."
+      ],
+      [
+        "Operador",
+        "Um pouquinho, deixa eu ver se já tem a aberta aqui. É perto do Clube Solaris?"
+      ],
+      [
+        "Solicitante",
+        "Isso."
+      ],
+      [
+        "Operador",
+        "A viatura já está deslocando, senhora, deixa eu ver aqui. O pessoal já está deslocando para atender, porque o pessoal saiu de Parapuru para atender você. Ta bom?"
+      ],
+      [
+        "Solicitante",
+        "Ah, tá bom então"
+      ],
+      [
+        "Operador",
+        "...ele deve ta chegando ai"
+      ],
+      [
+        "Solicitante",
+        "Tá"
+      ],
+      [
+        "Operador",
+        "Obrigada. Tchau."
+      ],
+      [
+        "Solicitante",
+        "Tchau"
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "Entre quadra 27/20, Bloco A, Lote 66, Setor Oeste",
+        "desc_tipo": "rua_referencia",
+        "rua": "Entre quadra 27/20, Bloco A",
+        "numero": "Lote 66",
+        "bairro": "Setor Oeste",
+        "cidade": "",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "SAMU",
+        "ref_endereco_completo": "Atrás do SAMU",
+        "ref_tipos": [
+          "government_building",
+          "health",
+          "point_of_interest"
+        ],
+        "ref_distancia": 0,
+        "complemento": ""
+      },
+      "Natureza": {
+        "Natureza": "Captura/resgate de Animal",
+        "Prioridade": "Baixa",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Damaris",
+      "Idade": null,
+      "Genero": "F",
+      "Numero": "",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 2
+    },
+    "roteiro": "Pera aí que eu vou te falar. Bombeiros de emergência. \n\nOi moço, boa tarde. Deixa eu te falar, meu bem. Eu não sei que eu liguei certo. É porque aqui na porta da minha casa tem um pé de romã e tem cacho de maribondo. E eu tenho três crianças pequenas. O que você me orienta a fazer? \n\n Bombeiro ir ai fazer a retirada pra senhora, pode ser? \n\n Pode, sim. \n\nAí, tá vendo como é que a gente se entende? \n\n Fala qual o nome da senhora. \n\nMeu nome é Damaris. \n\n Damaris Com Y ? \n\nCom I, normal \n\nAí sim, totalmente é abrasileirado, Desse jeito, Damaris. Senhora Damaris Onde os insetos estão? \n\n Eles estão \n\nNo pé de manga? \n\n Não, no pé de Romã \n\nNo pé não, na árvore, né? \n\nIsso (risos) \n\nNa arvore de romã. \n\n (muitos ruídos concorrendo com a fala do atendente). \n\n É maribondo ou é colmeia ou é abelha? \n\nÉ maribondo \n\nÉ uma caixa já, né? \n\n É \n\nCaixa de maribondo. Caixa de Maribondo. Está no local, o endereço é setor Centro Q20, quadra 20, lote 97? \n\n Não, 99. \n\nSetor Oeste, aqui está entre quadra 27, barra 20, bloco A, lote 66. \n\n Não, é quadra 27, casa 909, fundos, é porque é numa rua pequena que também tem entre quadra. \n\nAqui entre quadra 27 barra 20, bloco A, não é isso não? \n\nBloco A, casa 909. \n\nBloco A, casa 909. \n\n moço, espera aí, só conferir aqui porque eu mudei pra cá porque tem nem um mês. Só eu conferir aqui na frente aqui. \n\nFala o ponto de referência enquanto a senhora confere \n\nÉ, atrás do SAMU \n\nÉ porque aqui na frente Da onde eu moro, tá aqui Entre quadra 27, barra 20 Bloco A, lote 66. É frente a esse lote Porque o meu não é entre quadra, né Mas é na mesma rua. \n\nEntão lote 66 \n\n Isso \n\n Igual apareceu pra mim aqui \n\nTá, uhum. \n\n Lote 66 Aí aqui no complemento eu vou pôr em frente, é, é, lote 909. \n\nNo fundo \n\n(muitos ruídos concorrendo com a fala do atendente). \n\nAí o que eu ponho aqui? Fala aí. \n\nÉ, é no fundo do SAMU, aí você pode colocar em frente o lote 909, né? \n\n Em frente ao lote 909. \n\nIsso. \n\nEm frente ao lote 909. \n\n uhum \n\nRegistrado, encaminhado Para o quartel A senhora aguarda o contato do bombeiro, Eles vão aí, provavelmente à noite, Para fazer a retirada, Mas devem ligar para a senhora antes, ok? \n\nTá ok \n\n Algo mais? \n\nNão, obrigada \n\nPor nada. Boa sorte ai. \n\nObrigada ",
+    "participacoes": [
+      {
+        "pessoa": "Damaris",
+        "envolvimento": "Comunicante"
+      }
+    ],
+    "index": 3,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/4-captura_de_inseto.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Pera aí que eu vou te falar. Bombeiros de emergência."
+      ],
+      [
+        "Solicitante",
+        "Oi moço, boa tarde. Deixa eu te falar, meu bem. Eu não sei que eu liguei certo. É porque aqui na porta da minha casa tem um pé de romã e tem cacho de maribondo. E eu tenho três crianças pequenas. O que você me orienta a fazer?"
+      ],
+      [
+        "Operador",
+        "Bombeiro ir ai fazer a retirada pra senhora, pode ser?"
+      ],
+      [
+        "Solicitante",
+        "Pode, sim."
+      ],
+      [
+        "Operador",
+        "Aí, tá vendo como é que a gente se entende?"
+      ],
+      [
+        "Operador",
+        "Fala qual o nome da senhora."
+      ],
+      [
+        "Solicitante",
+        "Meu nome é Damaris."
+      ],
+      [
+        "Operador",
+        "Damaris Com Y ?"
+      ],
+      [
+        "Solicitante",
+        "Com I, normal"
+      ],
+      [
+        "Operador",
+        "Aí sim, totalmente é abrasileirado, Desse jeito, Damaris. Senhora Damaris Onde os insetos estão?"
+      ],
+      [
+        "Solicitante",
+        "Eles estão"
+      ],
+      [
+        "Operador",
+        "No pé de manga?"
+      ],
+      [
+        "Solicitante",
+        "Não, no pé de Romã"
+      ],
+      [
+        "Operador",
+        "No pé não, na árvore, né?"
+      ],
+      [
+        "Solicitante",
+        "Isso (risos)"
+      ],
+      [
+        "Operador",
+        "Na arvore de romã."
+      ],
+      [
+        "Operador",
+        "(muitos ruídos concorrendo com a fala do atendente)."
+      ],
+      [
+        "Operador",
+        "É maribondo ou é colmeia ou é abelha?"
+      ],
+      [
+        "Solicitante",
+        "É maribondo"
+      ],
+      [
+        "Operador",
+        "É uma caixa já, né?"
+      ],
+      [
+        "Solicitante",
+        "É"
+      ],
+      [
+        "Operador",
+        "Caixa de maribondo. Caixa de Maribondo. Está no local, o endereço é setor Centro Q20, quadra 20, lote 97?"
+      ],
+      [
+        "Solicitante",
+        "Não, 99."
+      ],
+      [
+        "Operador",
+        "Setor Oeste, aqui está entre quadra 27, barra 20, bloco A, lote 66."
+      ],
+      [
+        "Solicitante",
+        "Não, é quadra 27, casa 909, fundos, é porque é numa rua pequena que também tem entre quadra."
+      ],
+      [
+        "Operador",
+        "Aqui entre quadra 27 barra 20, bloco A, não é isso não?"
+      ],
+      [
+        "Solicitante",
+        "Bloco A, casa 909."
+      ],
+      [
+        "Operador",
+        "Bloco A, casa 909."
+      ],
+      [
+        "Solicitante",
+        "moço, espera aí, só conferir aqui porque eu mudei pra cá porque tem nem um mês. Só eu conferir aqui na frente aqui."
+      ],
+      [
+        "Operador",
+        "Fala o ponto de referência enquanto a senhora confere"
+      ],
+      [
+        "Solicitante",
+        "É, atrás do SAMU"
+      ],
+      [
+        "Solicitante",
+        "É porque aqui na frente Da onde eu moro, tá aqui Entre quadra 27, barra 20 Bloco A, lote 66. É frente a esse lote Porque o meu não é entre quadra, né Mas é na mesma rua."
+      ],
+      [
+        "Operador",
+        "Então lote 66"
+      ],
+      [
+        "Solicitante",
+        "Isso"
+      ],
+      [
+        "Operador",
+        "Igual apareceu pra mim aqui"
+      ],
+      [
+        "Solicitante",
+        "Tá, uhum."
+      ],
+      [
+        "Operador",
+        "Lote 66 Aí aqui no complemento eu vou pôr em frente, é, é, lote 909."
+      ],
+      [
+        "Solicitante",
+        "No fundo"
+      ],
+      [
+        "Operador",
+        "(muitos ruídos concorrendo com a fala do atendente)."
+      ],
+      [
+        "Operador",
+        "Aí o que eu ponho aqui? Fala aí."
+      ],
+      [
+        "Solicitante",
+        "É, é no fundo do SAMU, aí você pode colocar em frente o lote 909, né?"
+      ],
+      [
+        "Operador",
+        "Em frente ao lote 909."
+      ],
+      [
+        "Solicitante",
+        "Isso."
+      ],
+      [
+        "Operador",
+        "Em frente ao lote 909."
+      ],
+      [
+        "Solicitante",
+        "uhum"
+      ],
+      [
+        "Operador",
+        "Registrado, encaminhado Para o quartel A senhora aguarda o contato do bombeiro, Eles vão aí, provavelmente à noite, Para fazer a retirada, Mas devem ligar para a senhora antes, ok?"
+      ],
+      [
+        "Solicitante",
+        "Tá ok"
+      ],
+      [
+        "Operador",
+        "Algo mais?"
+      ],
+      [
+        "Solicitante",
+        "Não, obrigada"
+      ],
+      [
+        "Operador",
+        "Por nada. Boa sorte ai."
+      ],
+      [
+        "Solicitante",
+        "Obrigada"
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "QR 275, conjunto 8, casa 2, Treze de Julho",
+        "desc_tipo": "rua_numero",
+        "rua": "QR 275",
+        "numero": "conjunto 8",
+        "bairro": "Treze de Julho",
+        "cidade": "",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "Espetinho da Branca",
+        "ref_endereco_completo": "Perto do espetinho da branca",
+        "ref_tipos": [
+          "restaurant",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "ref_distancia": 0,
+        "complemento": "casa 2"
+      },
+      "Natureza": {
+        "Natureza": "Ataque Epilético/convulsão",
+        "Prioridade": "Alta",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Lua",
+      "Idade": null,
+      "Genero": "F",
+      "Numero": "final 1234",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 6
+    },
+    "roteiro": "Corpo de bombeiros, soldado Maria Oliveira\n\nÔ, boa noite Tem uma mulher passando mal aqui na quadra 275, conjunto 8 Casa 2\n\nAlô?\n\nOi\n\nEla tá passando mal de que?\n\nEu não sei, o filho dela me chamou aqui em casa agora Eu não sei\n\nTá respirando?\n\nEu não sei, ela tem ela tem problema de refluxo\n\nTá, ela tá engasgada?\n\nEu não sei, eu não tô na casa dela\n\nO senhor consegue ir la\n\nÃ?\n\nO senhor consegue ir lá ver o que que tá acontecendo?\n\nCara, eu não vou lá porque tá uma barulheira E eu não vou saber como comunicar com vocês, entendeu? Eu sou uma vizinha, eu tô escutando barulho da mulher, passando mal E tô passando informação pra vocês\n\nTá, mas é porque eu preciso saber o que que tá acontecendo pra saber se é pro corpo de bombeiros ...\n\nTá, então, tá, só me ouve aí, só me ouve aí Pera aí, só um momento, que eu vou lá agora Não espanta, não espanta Ei, ei, ei, dá licença, dá licença, dá licença, dá licença, dá licença, dá licença, ei, ela tá dando convulsão , ela tá dando convulsão , ela tá tremendo e vomitando, baba.\n\nTá,\n\n(conversas paralelas no local do incidente) mãe, ela\n\npõe ela virada pro lado de cima,\n\nela tá virada, o marido dela tá segurando ela desse jeito.\n\nA senhora tá aí na Treze de Julho?\n\nIsso.\n\nEla chegou a cair?\n\nÓ, ela caiu no sofá e ela tá babando e tremendo.\n\nTá\n\nE o filho dela, o filho dela tá bebendo e tá estressando ela. Ela já tem problema de psicológico.\n\nTá, só um instantinho, tá?\n\nAham. Tá onde?\n\nMeu nome.\n\nEla já tem problema de já refluxo. Ó.\n\nTá, a senhora tá na Treze de Julho?\n\nIsso, conjunto quadra 5, conjunto 8,\n\né QR?\n\nQR\n\nQR, 275,\n\nQR 275\n\nconjunto 8\n\nconjunto 6,\n\nconjunto 6, casa?\n\ncasa 4. Conjunto 8,casa 2.\n\nTá, me fala um ponto de referência aí.\n\nAqui é perto do espetinho da branca É porque assim, ó Ela já tem um problema de passar raiva O filho já está bebendo E ela passou raiva e começou a convulsão de novo.\n\nAh, me fala aí o nome da senhora, por favor\n\nLua\n\nDona Lua. O final do número da senhora é 1234.\n\nSim\n\nTá, registrei aqui, tá certo?\n\nOk\n\nAí a senhora fica aí de olho Se ela parar de respirar, a senhora entra em contato com a gente, por favor.\n\nNão, mas tipo assim, vai vir algum socorro ou não? Porque se ela tá de respirar, não tiver ninguém aqui.\n\nNão, o socorro vai se alocar, mas caso ela pare de respirar antes do socorro chegar, a senhora entra em contato com a gente.\n\nOk.\n\nTá certo?\n\nOk, qual é o seu nome?\n\nSoldado Maria Oliveira\n\nSoldado Maria Oliveira, beleza.\n\nTá bom, obrigada.\n\nPor nada.",
+    "participacoes": [
+      {
+        "pessoa": "Lua",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Mulher (vizinha)",
+        "envolvimento": "Vítima"
+      },
+      {
+        "pessoa": "Filho da vítima",
+        "envolvimento": "Testemunha"
+      },
+      {
+        "pessoa": "Marido da vítima",
+        "envolvimento": "Testemunha"
+      }
+    ],
+    "index": 4,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/5-convulsao.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Corpo de bombeiros, soldado Maria Oliveira"
+      ],
+      [
+        "Solicitante",
+        "Ô, boa noite Tem uma mulher passando mal aqui na quadra 275, conjunto 8 Casa 2"
+      ],
+      [
+        "Operador",
+        "Alô?"
+      ],
+      [
+        "Solicitante",
+        "Oi"
+      ],
+      [
+        "Operador",
+        "Ela tá passando mal de que?"
+      ],
+      [
+        "Solicitante",
+        "Eu não sei, o filho dela me chamou aqui em casa agora Eu não sei"
+      ],
+      [
+        "Operador",
+        "Tá respirando?"
+      ],
+      [
+        "Solicitante",
+        "Eu não sei, ela tem ela tem problema de refluxo"
+      ],
+      [
+        "Operador",
+        "Tá, ela tá engasgada?"
+      ],
+      [
+        "Solicitante",
+        "Eu não sei, eu não tô na casa dela"
+      ],
+      [
+        "Operador",
+        "O senhor consegue ir la"
+      ],
+      [
+        "Solicitante",
+        "Ã?"
+      ],
+      [
+        "Operador",
+        "O senhor consegue ir lá ver o que que tá acontecendo?"
+      ],
+      [
+        "Solicitante",
+        "Cara, eu não vou lá porque tá uma barulheira E eu não vou saber como comunicar com vocês, entendeu? Eu sou uma vizinha, eu tô escutando barulho da mulher, passando mal E tô passando informação pra vocês"
+      ],
+      [
+        "Operador",
+        "Tá, mas é porque eu preciso saber o que que tá acontecendo pra saber se é pro corpo de bombeiros ..."
+      ],
+      [
+        "Solicitante",
+        "Tá, então, tá, só me ouve aí, só me ouve aí Pera aí, só um momento, que eu vou lá agora Não espanta, não espanta Ei, ei, ei, dá licença, dá licença, dá licença, dá licença, dá licença, dá licença, ei, ela tá dando convulsão , ela tá dando convulsão , ela tá tremendo e vomitando, baba."
+      ],
+      [
+        "Operador",
+        "Tá,"
+      ],
+      [
+        "Solicitante",
+        "(conversas paralelas no local do incidente) mãe, ela"
+      ],
+      [
+        "Operador",
+        "põe ela virada pro lado de cima,"
+      ],
+      [
+        "Solicitante",
+        "ela tá virada, o marido dela tá segurando ela desse jeito."
+      ],
+      [
+        "Operador",
+        "A senhora tá aí na Treze de Julho?"
+      ],
+      [
+        "Solicitante",
+        "Isso."
+      ],
+      [
+        "Operador",
+        "Ela chegou a cair?"
+      ],
+      [
+        "Solicitante",
+        "Ó, ela caiu no sofá e ela tá babando e tremendo."
+      ],
+      [
+        "Operador",
+        "Tá"
+      ],
+      [
+        "Solicitante",
+        "E o filho dela, o filho dela tá bebendo e tá estressando ela. Ela já tem problema de psicológico."
+      ],
+      [
+        "Operador",
+        "Tá, só um instantinho, tá?"
+      ],
+      [
+        "Solicitante",
+        "Aham. Tá onde?"
+      ],
+      [
+        "Solicitante",
+        "Meu nome."
+      ],
+      [
+        "Solicitante",
+        "Ela já tem problema de já refluxo. Ó."
+      ],
+      [
+        "Operador",
+        "Tá, a senhora tá na Treze de Julho?"
+      ],
+      [
+        "Solicitante",
+        "Isso, conjunto quadra 5, conjunto 8,"
+      ],
+      [
+        "Operador",
+        "é QR?"
+      ],
+      [
+        "Solicitante",
+        "QR"
+      ],
+      [
+        "Operador",
+        "QR, 275,"
+      ],
+      [
+        "Solicitante",
+        "QR 275"
+      ],
+      [
+        "Operador",
+        "conjunto 8"
+      ],
+      [
+        "Solicitante",
+        "conjunto 6,"
+      ],
+      [
+        "Operador",
+        "conjunto 6, casa?"
+      ],
+      [
+        "Solicitante",
+        "casa 4. Conjunto 8,casa 2."
+      ],
+      [
+        "Operador",
+        "Tá, me fala um ponto de referência aí."
+      ],
+      [
+        "Solicitante",
+        "Aqui é perto do espetinho da branca É porque assim, ó Ela já tem um problema de passar raiva O filho já está bebendo E ela passou raiva e começou a convulsão de novo."
+      ],
+      [
+        "Operador",
+        "Ah, me fala aí o nome da senhora, por favor"
+      ],
+      [
+        "Solicitante",
+        "Lua"
+      ],
+      [
+        "Operador",
+        "Dona Lua. O final do número da senhora é 1234."
+      ],
+      [
+        "Solicitante",
+        "Sim"
+      ],
+      [
+        "Operador",
+        "Tá, registrei aqui, tá certo?"
+      ],
+      [
+        "Solicitante",
+        "Ok"
+      ],
+      [
+        "Operador",
+        "Aí a senhora fica aí de olho Se ela parar de respirar, a senhora entra em contato com a gente, por favor."
+      ],
+      [
+        "Solicitante",
+        "Não, mas tipo assim, vai vir algum socorro ou não? Porque se ela tá de respirar, não tiver ninguém aqui."
+      ],
+      [
+        "Operador",
+        "Não, o socorro vai se alocar, mas caso ela pare de respirar antes do socorro chegar, a senhora entra em contato com a gente."
+      ],
+      [
+        "Solicitante",
+        "Ok."
+      ],
+      [
+        "Operador",
+        "Tá certo?"
+      ],
+      [
+        "Solicitante",
+        "Ok, qual é o seu nome?"
+      ],
+      [
+        "Operador",
+        "Soldado Maria Oliveira"
+      ],
+      [
+        "Solicitante",
+        "Soldado Maria Oliveira, beleza."
+      ],
+      [
+        "Operador",
+        "Tá bom, obrigada."
+      ],
+      [
+        "Solicitante",
+        "Por nada."
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "Conjunto 5, Casa 10, Próximo ao Colégio da 55",
+        "desc_tipo": "rua_numero",
+        "rua": "Conjunto 5",
+        "numero": "Casa 10",
+        "bairro": "",
+        "cidade": "",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "Colégio da 55",
+        "ref_endereco_completo": "Próximo ao Colégio da 55",
+        "ref_tipos": [
+          "school",
+          "point_of_interest",
+          "establishment"
+        ],
+        "ref_distancia": 0,
+        "complemento": ""
+      },
+      "Natureza": {
+        "Natureza": "Ferimento Por Arma Branca",
+        "Prioridade": "Alta",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Josefa Santos Silva",
+      "Idade": 62,
+      "Genero": "F",
+      "Numero": "",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 8
+    },
+    "roteiro": "Bombeiros, Emergencia, emergência, boa tarde.\n\nBoa tarde. Rapaz, aqui é da 55. Um abrigo familiar aqui. Eu sou o padrasto do rapaz.\n\nCerto\n\nE a mulher deu uma futucada nele com uma faca no peito e ele tá passando mal.\n\nSó um minutinho, tá?\n\n(conversa paralela no demandante) Ele disse que não é pra ligar...ele disse que não é pra ligar\n\nComo é o nome?\n\nOi, como é o seu nome?\n\nÉ... Josefa Santos Silva... A mãe do... Da vítima\n\nComo é o nome da senhora? Josefa?\n\nJosefa Santos Silva\n\nCerto, senhora Josefa. Qual é o endereço aí?\n\nAqui é 800, conjunto vassouras, Casa 10.\n\nCasa 10\n\nÉ, moço, por favor, se vocês puderem vim rápido? Eu tô nervosa, moço. Eu sou uma senhora de 62 anos e eu tô nervosa.\n\nCerto, senhora Josefa. É o filho da senhora que foi...\n\nFoi a mulher, ela morava aqui mais eu, tem dois mês. Era enquanto ela arrumava um aluguel. Aí ela mudou hoje e aí quando ela voltou pra pegar uma TV dela aí foi a hora que ele chegou e aí começaram aquela confusão, a discussão. E aí ele queria que ela devolvesse um dinheiro pra ele e aí começaram a discussão e aí ela empurrou ele, começou as coisas. E ele empurrou ela e ela furou ele com a faquinha de mesa.\n\nAcertou ele aonde, senhora?\n\nMais ou menos na região do peito, do lado direito.\n\nDo lado direito, né?\n\nFoi e tá sangrando, moço. Ele tá sangrando. Eu chamei o meu outro filho. Já chegou, tá aqui me ajudando, mas eu tô nervosa. Moço, eu tô muito nervosa.\n\nCerto, a senhora calma um pouquinho que eu já tô acabando de cadastrar aqui, tá?\n\nTá bom\n\nAí próximo da casa da senhora aí tem algum colégio, comércio?\n\nTem um colégio da 55. Tem um colégio da 55.\n\nPróximo do colégio da 55, né?\n\nÉ, bem próximo só que o colégio de quem vem da Ponta Verde, eu não sei se você conhece a Ponta Verde. O colégio fica, o colégio fica do lado da direita e minha casa fica do lado da esquerda. Fica no conjunto 5.\n\nO Ponta Verde é perto da casa da senhora?\n\nTem uma avenida, mas ela é distante mais ou menos. Andando a pé, a gente caminha uns 10 minutos uns 7 minutos.\n\nÉ conjunto 5, né?\n\nÉ, eu moro no conjunto 5 Casa 10.\n\nCerto, já foi cadastrado aqui, tá?\n\nTá bom.\n\nDaqui a pouco tá aí.\n\nTá bom, moço, eu agradeço, tá bom? Agradeço, senhor. Obrigado pela atenção. Obrigado, tchau.\n\nPode desligar e aguardar, tá? A viatura já vai.\n\nOi?\n\nPode desligar, viu? Daqui a pouco a... tá aí.\n\nTá bom, moço, é porque eu fico desorientada, mas obrigado.\n\nDe nada, senhora..",
+    "participacoes": [
+      {
+        "pessoa": "Josefa Santos Silva",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Padrasto",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Filho da Sra. Josefa",
+        "envolvimento": "Vítima"
+      },
+      {
+        "pessoa": "Mulher",
+        "envolvimento": "Autor"
+      },
+      {
+        "pessoa": "Outro filho",
+        "envolvimento": "Testemunha"
+      }
+    ],
+    "index": 5,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/6-ferimento_por_arma_branca.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Bombeiros, Emergencia, emergência, boa tarde."
+      ],
+      [
+        "Solicitante",
+        "Boa tarde. Rapaz, aqui é da 55. Um abrigo familiar aqui. Eu sou o padrasto do rapaz."
+      ],
+      [
+        "Operador",
+        "Certo"
+      ],
+      [
+        "Solicitante",
+        "E a mulher deu uma futucada nele com uma faca no peito e ele tá passando mal."
+      ],
+      [
+        "Operador",
+        "Só um minutinho, tá?"
+      ],
+      [
+        "Solicitante",
+        "(conversa paralela no demandante) Ele disse que não é pra ligar...ele disse que não é pra ligar"
+      ],
+      [
+        "Operador",
+        "Como é o nome?"
+      ],
+      [
+        "Operador",
+        "Oi, como é o seu nome?"
+      ],
+      [
+        "Solicitante",
+        "É... Josefa Santos Silva... A mãe do... Da vítima"
+      ],
+      [
+        "Operador",
+        "Como é o nome da senhora? Josefa?"
+      ],
+      [
+        "Solicitante",
+        "Josefa Santos Silva"
+      ],
+      [
+        "Operador",
+        "Certo, senhora Josefa. Qual é o endereço aí?"
+      ],
+      [
+        "Solicitante",
+        "Aqui é 800, conjunto vassouras, Casa 10."
+      ],
+      [
+        "Operador",
+        "Casa 10"
+      ],
+      [
+        "Solicitante",
+        "É, moço, por favor, se vocês puderem vim rápido? Eu tô nervosa, moço. Eu sou uma senhora de 62 anos e eu tô nervosa."
+      ],
+      [
+        "Operador",
+        "Certo, senhora Josefa. É o filho da senhora que foi..."
+      ],
+      [
+        "Solicitante",
+        "Foi a mulher, ela morava aqui mais eu, tem dois mês. Era enquanto ela arrumava um aluguel. Aí ela mudou hoje e aí quando ela voltou pra pegar uma TV dela aí foi a hora que ele chegou e aí começaram aquela confusão, a discussão. E aí ele queria que ela devolvesse um dinheiro pra ele e aí começaram a discussão e aí ela empurrou ele, começou as coisas. E ele empurrou ela e ela furou ele com a faquinha de mesa."
+      ],
+      [
+        "Operador",
+        "Acertou ele aonde, senhora?"
+      ],
+      [
+        "Solicitante",
+        "Mais ou menos na região do peito, do lado direito."
+      ],
+      [
+        "Operador",
+        "Do lado direito, né?"
+      ],
+      [
+        "Solicitante",
+        "Foi e tá sangrando, moço. Ele tá sangrando. Eu chamei o meu outro filho. Já chegou, tá aqui me ajudando, mas eu tô nervosa. Moço, eu tô muito nervosa."
+      ],
+      [
+        "Operador",
+        "Certo, a senhora calma um pouquinho que eu já tô acabando de cadastrar aqui, tá?"
+      ],
+      [
+        "Solicitante",
+        "Tá bom"
+      ],
+      [
+        "Operador",
+        "Aí próximo da casa da senhora aí tem algum colégio, comércio?"
+      ],
+      [
+        "Solicitante",
+        "Tem um colégio da 55. Tem um colégio da 55."
+      ],
+      [
+        "Operador",
+        "Próximo do colégio da 55, né?"
+      ],
+      [
+        "Solicitante",
+        "É, bem próximo só que o colégio de quem vem da Ponta Verde, eu não sei se você conhece a Ponta Verde. O colégio fica, o colégio fica do lado da direita e minha casa fica do lado da esquerda. Fica no conjunto 5."
+      ],
+      [
+        "Operador",
+        "O Ponta Verde é perto da casa da senhora?"
+      ],
+      [
+        "Solicitante",
+        "Tem uma avenida, mas ela é distante mais ou menos. Andando a pé, a gente caminha uns 10 minutos uns 7 minutos."
+      ],
+      [
+        "Operador",
+        "É conjunto 5, né?"
+      ],
+      [
+        "Solicitante",
+        "É, eu moro no conjunto 5 Casa 10."
+      ],
+      [
+        "Operador",
+        "Certo, já foi cadastrado aqui, tá?"
+      ],
+      [
+        "Solicitante",
+        "Tá bom."
+      ],
+      [
+        "Operador",
+        "Daqui a pouco tá aí."
+      ],
+      [
+        "Solicitante",
+        "Tá bom, moço, eu agradeço, tá bom? Agradeço, senhor. Obrigado pela atenção. Obrigado, tchau."
+      ],
+      [
+        "Operador",
+        "Pode desligar e aguardar, tá? A viatura já vai."
+      ],
+      [
+        "Solicitante",
+        "Oi?"
+      ],
+      [
+        "Operador",
+        "Pode desligar, viu? Daqui a pouco a... tá aí."
+      ],
+      [
+        "Solicitante",
+        "Tá bom, moço, é porque eu fico desorientada, mas obrigado."
+      ],
+      [
+        "Operador",
+        "De nada, senhora.."
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "Setor P Norte, Chacara 150, Santa Maria, Cidadelândia",
+        "desc_tipo": "rua_numero_bairro_cidade",
+        "rua": "Setor P Norte",
+        "numero": "Chacara 150",
+        "bairro": "Santa Maria",
+        "cidade": "Cidadelândia",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "",
+        "ref_endereco_completo": "",
+        "ref_tipos": [
+        ],
+        "ref_distancia": 0,
+        "complemento": ""
+      },
+      "Natureza": {
+        "Natureza": "Incêndio Em Vegetação",
+        "Prioridade": "Alta",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Cleonice",
+      "Idade": null,
+      "Genero": "F",
+      "Numero": "",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 6
+    },
+    "roteiro": "Bombeiro, emergência\n\nEscuta, é porque tem um fogo muito alto aqui no Santa Maria , No mato aqui, Eu não sei dizer direito, meu Deus do céu, E não está conseguindo acalmar esse fogo, Ele está indo para o mato seco aqui .\n\nAonde é isso aí?\n\nÉ no Santa Maria , aqui na Cidadelândia.\n\nSanta Maria .\n\nEstá uma fumaceira. A gente está jogando no balde\n\nÉ, é, fogo no mato, é?\n\nÉ. Ixi\n\nVou ver se está registrado aqui. Santa Maria .\n\nÉ. E a fumaça está forte aqui, viu?\n\nÉ?\n\nNão estou vendo mais nem o rapaz que está do outro lado tentando apagar.\n\nÉ muito fogo aí, é?\n\nÉ, se desse para o seu...\n\nÉ fogo ou é só mais fumaça?\n\nÉ fogo e fumaça, fogo e fumaça.\n\nTá ameaçando residência aí?\n\nTá, tá indo em direção de uma casa.\n\nÉ, setor P Norte, é? Chacara 150?\n\nÉ, é.\n\nSanta Maria .\n\nÉ.\n\nQual o seu nome?\n\nCleonice.\n\nOi? Qual o seu nome?\n\nCleonice.\n\nNão entendi, foi nada.\n\nÉ Cleonice.\n\nCleonice, Cleonice.\n\nIsso, isso. É porque eu tô com... meu Deus do céu, tá chegando lá.\n\nTá. Tá bom, Cleonice. Vou mandar o socorro aí, tá?\n\nTá. Ele falou que tá vindo.\n\nConseguiu apagar aí não, né? Oi. Fala sacanagem. Aqui está de sério. Aqui é o que diz. Aqui se digita, tu olha a tela, olha a outra, está ouvindo a pessoa conversar e está digitando e prestando atenção. A gente está fazendo um monte de coisa. É tipo o homem que está fazendo comigo.",
+    "participacoes": [
+      {
+        "pessoa": "Cleonice",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Rapaz",
+        "envolvimento": "Testemunha"
+      }
+    ],
+    "index": 6,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/7-incêndio_florestal.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Bombeiro, emergência"
+      ],
+      [
+        "Solicitante",
+        "Escuta, é porque tem um fogo muito alto aqui no Santa Maria , No mato aqui, Eu não sei dizer direito, meu Deus do céu, E não está conseguindo acalmar esse fogo, Ele está indo para o mato seco aqui ."
+      ],
+      [
+        "Operador",
+        "Aonde é isso aí?"
+      ],
+      [
+        "Solicitante",
+        "É no Santa Maria , aqui na Cidadelândia."
+      ],
+      [
+        "Operador",
+        "Santa Maria ."
+      ],
+      [
+        "Solicitante",
+        "Está uma fumaceira. A gente está jogando no balde"
+      ],
+      [
+        "Operador",
+        "É, é, fogo no mato, é?"
+      ],
+      [
+        "Solicitante",
+        "É. Ixi"
+      ],
+      [
+        "Operador",
+        "Vou ver se está registrado aqui. Santa Maria ."
+      ],
+      [
+        "Solicitante",
+        "É. E a fumaça está forte aqui, viu?"
+      ],
+      [
+        "Operador",
+        "É?"
+      ],
+      [
+        "Solicitante",
+        "Não estou vendo mais nem o rapaz que está do outro lado tentando apagar."
+      ],
+      [
+        "Operador",
+        "É muito fogo aí, é?"
+      ],
+      [
+        "Solicitante",
+        "É, se desse para o seu..."
+      ],
+      [
+        "Operador",
+        "É fogo ou é só mais fumaça?"
+      ],
+      [
+        "Solicitante",
+        "É fogo e fumaça, fogo e fumaça."
+      ],
+      [
+        "Operador",
+        "Tá ameaçando residência aí?"
+      ],
+      [
+        "Solicitante",
+        "Tá, tá indo em direção de uma casa."
+      ],
+      [
+        "Operador",
+        "É, setor P Norte, é? Chacara 150?"
+      ],
+      [
+        "Solicitante",
+        "É, é."
+      ],
+      [
+        "Operador",
+        "Santa Maria ."
+      ],
+      [
+        "Solicitante",
+        "É."
+      ],
+      [
+        "Operador",
+        "Qual o seu nome?"
+      ],
+      [
+        "Solicitante",
+        "Cleonice."
+      ],
+      [
+        "Operador",
+        "Oi? Qual o seu nome?"
+      ],
+      [
+        "Solicitante",
+        "Cleonice."
+      ],
+      [
+        "Operador",
+        "Não entendi, foi nada."
+      ],
+      [
+        "Solicitante",
+        "É Cleonice."
+      ],
+      [
+        "Operador",
+        "Cleonice, Cleonice."
+      ],
+      [
+        "Solicitante",
+        "Isso, isso. É porque eu tô com... meu Deus do céu, tá chegando lá."
+      ],
+      [
+        "Operador",
+        "Tá. Tá bom, Cleonice. Vou mandar o socorro aí, tá?"
+      ],
+      [
+        "Solicitante",
+        "Tá. Ele falou que tá vindo."
+      ],
+      [
+        "Operador",
+        "Conseguiu apagar aí não, né? Oi. Fala sacanagem. Aqui está de sério. Aqui é o que diz. Aqui se digita, tu olha a tela, olha a outra, está ouvindo a pessoa conversar e está digitando e prestando atenção. A gente está fazendo um monte de coisa. É tipo o homem que está fazendo comigo."
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "Quadra 101, Plano Piloto",
+        "desc_tipo": "rua_referencia",
+        "rua": "Quadra 101",
+        "numero": "",
+        "bairro": "Plano Piloto",
+        "cidade": "",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "Boa Viagem",
+        "ref_endereco_completo": "Quadra 101, em frente a Boa Viagem",
+        "ref_tipos": [
+          "establishment",
+          "point_of_interest"
+        ],
+        "ref_distancia": 0,
+        "complemento": ""
+      },
+      "Natureza": {
+        "Natureza": "Queda de Arvore",
+        "Prioridade": "Média",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Armando",
+      "Idade": null,
+      "Genero": "H",
+      "Numero": "",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 1
+    },
+    "roteiro": "Bombeiro de Emergencia, boa tarde Alô\n\nOi, boa tarde Boa tarde\n\nBoa tarde\n\nOi, ói eu queria avisar que aqui na 101 caiu um pé de manga no meio da via e ta obstruído.\n\nComo é que é o negócio?\n\nNa quadra 101, aqui em frente a Boa Viagem, caiu dois galhinhos de manga no meio da via e a via esta obstruída\n\nno meio da via ?\n\nisso\n\nentão e obstruiu aí ?\n\nsim, não tá tendo passagem pro lado do bloco G, nem o pessoal do bloco G não pode sair também porque tá obstruído da via\n\nsó um minuto (pausa mediana) Só um minuto Aí está impedindo o trânsito de carro, é?\n\nSim Inclusive tem outra galha que está Tá tipo assim, correndo muito perigo pra cair em cima aqui do...\n\nVocê tá no plano piloto aí?\n\nSim, eu trabalho aqui no...\n\né SQS 704?\n\nIsso, bloco I.\n\nBloco I, apartamento 303.\n\nNão, eu sou da portaria. Mas já te comunicaram, então, já?\n\nNão, porque eu pego aqui... Qual o nome do senhor? O ponto de referência, aliás.\n\nMeu nome é Armando. O ponto de referência é na igreja São Miguel, né?\n\nIgreja São Miguel?\n\nIsso.\n\nEntão é uma paróquia?\n\nNão, é tipo assim, a referência mais próxima que eu posso te dar aqui é a igreja São Miguel.\n\nSó que aí você tem que dobrar à esquerda e descer por um lado da quadra, no meio da quadra.\n\nEu sei, mas a igreja é católica?\n\nSim.\n\nEntão é uma paróquia?\n\nÉ, paróquia São Miguel.\n\nE o nome do senhor é Armando.\n\nSim\n\nSr. Armando, muito obrigado por ter ligado para nós. A ocorrência do senhor já está gerada na mesa do bombeiro, é só aguardar, tá ok?\n\nOk.\n\nObrigado, boa noite.",
+    "participacoes": [
+      {
+        "pessoa": "Armando",
+        "envolvimento": "Comunicante"
+      }
+    ],
+    "index": 9,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/10-queda_de_arvore.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Bombeiro de Emergencia, boa tarde Alô"
+      ],
+      [
+        "Solicitante",
+        "Oi, boa tarde Boa tarde"
+      ],
+      [
+        "Operador",
+        "Boa tarde"
+      ],
+      [
+        "Solicitante",
+        "Oi, ói eu queria avisar que aqui na 101 caiu um pé de manga no meio da via e ta obstruído."
+      ],
+      [
+        "Operador",
+        "Como é que é o negócio?"
+      ],
+      [
+        "Solicitante",
+        "Na quadra 101, aqui em frente a Boa Viagem, caiu dois galhinhos de manga no meio da via e a via esta obstruída"
+      ],
+      [
+        "Operador",
+        "no meio da via ?"
+      ],
+      [
+        "Solicitante",
+        "isso"
+      ],
+      [
+        "Operador",
+        "então e obstruiu aí ?"
+      ],
+      [
+        "Solicitante",
+        "sim, não tá tendo passagem pro lado do bloco G, nem o pessoal do bloco G não pode sair também porque tá obstruído da via"
+      ],
+      [
+        "Operador",
+        "só um minuto (pausa mediana) Só um minuto Aí está impedindo o trânsito de carro, é?"
+      ],
+      [
+        "Solicitante",
+        "Sim Inclusive tem outra galha que está Tá tipo assim, correndo muito perigo pra cair em cima aqui do..."
+      ],
+      [
+        "Operador",
+        "Você tá no plano piloto aí?"
+      ],
+      [
+        "Solicitante",
+        "Sim, eu trabalho aqui no..."
+      ],
+      [
+        "Operador",
+        "é SQS 704?"
+      ],
+      [
+        "Solicitante",
+        "Isso, bloco I."
+      ],
+      [
+        "Operador",
+        "Bloco I, apartamento 303."
+      ],
+      [
+        "Solicitante",
+        "Não, eu sou da portaria. Mas já te comunicaram, então, já?"
+      ],
+      [
+        "Operador",
+        "Não, porque eu pego aqui... Qual o nome do senhor? O ponto de referência, aliás."
+      ],
+      [
+        "Solicitante",
+        "Meu nome é Armando. O ponto de referência é na igreja São Miguel, né?"
+      ],
+      [
+        "Operador",
+        "Igreja São Miguel?"
+      ],
+      [
+        "Solicitante",
+        "Isso."
+      ],
+      [
+        "Operador",
+        "Então é uma paróquia?"
+      ],
+      [
+        "Solicitante",
+        "Não, é tipo assim, a referência mais próxima que eu posso te dar aqui é a igreja São Miguel."
+      ],
+      [
+        "Solicitante",
+        "Só que aí você tem que dobrar à esquerda e descer por um lado da quadra, no meio da quadra."
+      ],
+      [
+        "Operador",
+        "Eu sei, mas a igreja é católica?"
+      ],
+      [
+        "Solicitante",
+        "Sim."
+      ],
+      [
+        "Operador",
+        "Então é uma paróquia?"
+      ],
+      [
+        "Solicitante",
+        "É, paróquia São Miguel."
+      ],
+      [
+        "Operador",
+        "E o nome do senhor é Armando."
+      ],
+      [
+        "Solicitante",
+        "Sim"
+      ],
+      [
+        "Operador",
+        "Sr. Armando, muito obrigado por ter ligado para nós. A ocorrência do senhor já está gerada na mesa do bombeiro, é só aguardar, tá ok?"
+      ],
+      [
+        "Solicitante",
+        "Ok."
+      ],
+      [
+        "Operador",
+        "Obrigado, boa noite."
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "Avenida Tancredo Neves, Lote 10, Capucho",
+        "desc_tipo": "rua_numero_bairro",
+        "rua": "Avenida Tancredo Neves",
+        "numero": "Lote 10",
+        "bairro": "Capucho",
+        "cidade": "",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "Mercado Praias do Nordeste",
+        "ref_endereco_completo": "Avenida Tancredo Neves, QNE 87",
+        "ref_tipos": [
+          "market",
+          "store",
+          "point_of_interest",
+          "establishment"
+        ],
+        "ref_distancia": 0,
+        "complemento": ""
+      },
+      "Natureza": {
+        "Natureza": "Emergência Psiquiátrica",
+        "Prioridade": "Média",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Joana",
+      "Idade": null,
+      "Genero": "F",
+      "Numero": "",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 2
+    },
+    "roteiro": "Bombeiro de Emergencia, boa tarde\n\nBoa tarde, com quem eu falo?\n\nO subtenente Celio\n\nCelio, é o seguinte Tem uma moça aqui em frente, uma senhora, eu não sei Eu não sei se ela está com insanidade mental Ela tirou a roupa e está andando aqui na Tancredo Neves Eu queria saber como é que eu procedo Se os bombeiros vêm ajudar ela a recolher, eu não sei\n\nPeraí, soube ver uma ocorrência aqui, peraí.\n\nTá bom, obrigada.\n\nEla tá sem roupa, é ?\n\nIsso. Ela tá em frente ao Praias do Nordeste, sentada. Ela já andou, foi lá pra cima e voltou ali pro canto de novo.\n\nSexo feminino?\n\nIsso.\n\nEm qual lugar é que ela está?\n\nAqui é a QNE 87.\n\nNa rua, né?\n\nNa Avenida Tancredo Neves ,\n\nisso mesmo. Na principal.\n\nNorte. Você está aí no setor?\n\nÉ na Tancredo Neves . Capucho\n\nNa QNE87?\n\nIsso\n\nLote 10? hm\n\nIsso\n\nTem ponto de referência ai?\n\nTem, é o Praias do Nordeste\n\nPraias do Nordeste é o que?\n\nÉ o mercado E é perto das lojas americanas que fecharam.\n\nMercado Praias do Nordeste. Qual o nome da senhora?\n\nÉ Joana.\n\nA ocorrência na mesa do bombeiro para atendimento é só aguardar, dona Joana.\n\nTá bom. Muitíssimo obrigada pela atenção.\n\nObrigado, senhora. Tenha uma boa tarde.\n\nBoa tarde.",
+    "participacoes": [
+      {
+        "pessoa": "Joana",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Senhora (Moça)",
+        "envolvimento": "Vítima"
+      }
+    ],
+    "index": 10,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/11-surto_psicótico.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Bombeiro de Emergencia, boa tarde"
+      ],
+      [
+        "Solicitante",
+        "Boa tarde, com quem eu falo?"
+      ],
+      [
+        "Operador",
+        "O subtenente Celio"
+      ],
+      [
+        "Solicitante",
+        "Celio, é o seguinte Tem uma moça aqui em frente, uma senhora, eu não sei Eu não sei se ela está com insanidade mental Ela tirou a roupa e está andando aqui na Tancredo Neves Eu queria saber como é que eu procedo Se os bombeiros vêm ajudar ela a recolher, eu não sei"
+      ],
+      [
+        "Operador",
+        "Peraí, soube ver uma ocorrência aqui, peraí."
+      ],
+      [
+        "Solicitante",
+        "Tá bom, obrigada."
+      ],
+      [
+        "Operador",
+        "Ela tá sem roupa, é ?"
+      ],
+      [
+        "Solicitante",
+        "Isso. Ela tá em frente ao Praias do Nordeste, sentada. Ela já andou, foi lá pra cima e voltou ali pro canto de novo."
+      ],
+      [
+        "Operador",
+        "Sexo feminino?"
+      ],
+      [
+        "Solicitante",
+        "Isso."
+      ],
+      [
+        "Operador",
+        "Em qual lugar é que ela está?"
+      ],
+      [
+        "Solicitante",
+        "Aqui é a QNE 87."
+      ],
+      [
+        "Operador",
+        "Na rua, né?"
+      ],
+      [
+        "Solicitante",
+        "Na Avenida Tancredo Neves ,"
+      ],
+      [
+        "Solicitante",
+        "isso mesmo. Na principal."
+      ],
+      [
+        "Operador",
+        "Norte. Você está aí no setor?"
+      ],
+      [
+        "Solicitante",
+        "É na Tancredo Neves . Capucho"
+      ],
+      [
+        "Operador",
+        "Na QNE87?"
+      ],
+      [
+        "Solicitante",
+        "Isso"
+      ],
+      [
+        "Operador",
+        "Lote 10? hm"
+      ],
+      [
+        "Solicitante",
+        "Isso"
+      ],
+      [
+        "Operador",
+        "Tem ponto de referência ai?"
+      ],
+      [
+        "Solicitante",
+        "Tem, é o Praias do Nordeste"
+      ],
+      [
+        "Operador",
+        "Praias do Nordeste é o que?"
+      ],
+      [
+        "Solicitante",
+        "É o mercado E é perto das lojas americanas que fecharam."
+      ],
+      [
+        "Operador",
+        "Mercado Praias do Nordeste. Qual o nome da senhora?"
+      ],
+      [
+        "Solicitante",
+        "É Joana."
+      ],
+      [
+        "Operador",
+        "A ocorrência na mesa do bombeiro para atendimento é só aguardar, dona Joana."
+      ],
+      [
+        "Solicitante",
+        "Tá bom. Muitíssimo obrigada pela atenção."
+      ],
+      [
+        "Operador",
+        "Obrigado, senhora. Tenha uma boa tarde."
+      ],
+      [
+        "Solicitante",
+        "Boa tarde."
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "QSA 54, Loja 91, Taguatinga",
+        "desc_tipo": "rua_numero_complemento_bairro",
+        "rua": "QSA",
+        "numero": "54",
+        "bairro": "Taguatinga",
+        "estado": "",
+        "CEP": "72098732",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "Tarja Branca (farmácia de manipulação)",
+        "ref_endereco_completo": "QSA 54, Loja 91, Taguatinga",
+        "ref_tipos": [
+          "pharmacy",
+          "drugstore",
+          "store",
+          "health",
+          "point_of_interest",
+          "establishment"
+        ],
+        "ref_distancia": 0,
+        "complemento": "Loja 91"
+      },
+      "Natureza": {
+        "Natureza": "Acidente de Trabalho / Trauma (Pancada)",
+        "Prioridade": "Média",
+        "TiposAgencia": "CdBM",
+        "Descrição": "Funcionário (Carlos) sofreu acidente de trabalho. Levou uma pancada forte na cabeça (região entre os olhos e nariz) de uma máquina (alavanca). Vítima está tonta, tremendo de dor, com corte e sangramento no nariz."
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Bartolomeu",
+      "Idade": null,
+      "Genero": "H",
+      "Numero": "",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 4
+    },
+    "roteiro": "Bombeiros emergência.\nBom dia, se você fala com o Bartolomeu aqui da Tarja Branca , eu tô com um amigo meu que bateu a cabeça, de levou uma pancada na cabeça aqui, é, entre o nariz, na verdade o olho. É com você do bombeiro, ou é Samu?\nRepete aí que a ligação não tá legal não. O que que aconteceu? Eu sei que se um colega seu...\nÉ, um colega meu que ele no trabalha, ele levou uma pancada, isso. Ele levou uma pancada.\nLevou Uma pancada aonde?\nNa região entre o nariz e os olhos.\nAham, e tá sangrando?\nEle tá tonto e ele levou um corte, né? Tá com um corte no nariz.\nTá, a pancada foi de quê? Como que foi?\nÉ uma máquina, ele foi mexer em uma máquina. E ela dá tipo um... Ela é tipo uma alavanca. Na hora que ela foi, ele levantou a cabeça e ela bateu na cabeça dele.\nDói pra caramba, viu?\nIsso, né? Sabe essa região que fica na metade, entre os olhos?\nAham.\nFoi nessa região.\nÉ bom ir no hospital pra ver se não fraturou, né?\nIsso.\nÉ a única parte do nariz que tem osso. É aqui com a gente mesmo, eu vou registrar a sua ocorrência.\nTá, tá bom. E aí, você quer o endereço?\nSó um minutinho, por gentileza, que eu vou pedindo e o senhor vai me falando. Falou?\nTá bom, ok. Tem que pedir pra pressionar aí, tá?\n(Silvestre! )\n(Avisou o Paulo lá já... Falou que é... Falou que é que não é o meu, tá vendo ele saindo, viu? Mauro! Mas você que é o meu, você é o meu amigo. Pressiona, pressiona, pressiona... Não tiro mais. Ó que eu peguei um dia na periquina.)\nÉ da Tarja Branca c? Obrigado.\nIsso, da Tarja Branca c. Aqui é Q.S.A. 54, loja 91.\nso um minuto\nA gente desce ele aqui pra sala aqui, aguarda vocês ou deixei aqui onde ele tá mesmo?\nÉ da Tarja Branca c.\n(O Tenente mandou eu voltar, vc não viu ali? O Tenente mandou eu voltar porque estava bombando aqui para ficar )\nO funcionário da Tarja Branca sofreu acidente. Foi na máquina, né?\nIsso, né?\nNa E máquina de serviço, né?\nIsso, exatamente. A pancada foi forte. Vou colocar ele lá na sala, tá? Ele tá se tremendo aqui, ele tá sentindo muita dor, né? Vou colocar ele aqui na sala, tá?\n(Vem, Carlos. Tá bom? Tira a coisa. Pega pro celular, mano )\nEle sofreu lesão no nariz, né?\nIsso, exatamente. Na região entre os olhos. Tá sentindo muita dor O rapaz tá tremendo aqui\nCom sangramento, né?\nIsso, tá sangrando\nO endereço é Setor A.S.U.Q.S.A.11 Lote 21\nIsso, exatamente\nTá aqui, CSB5 Lote 9\nIsso, exatamente\nApartamento 603\nQ.S.A.54 QSA54 Loja 91\nEntão já mudou esse...\nIsso\nPega uma soltada, pode pressionar, por favor\nO seu CEP\nIsso ai é Taguatinga\nIsso O CEP é 72098732\nNão, o CEP não Fala o endereço, QS\nQSA54 Loja 91 Ao lado da... Como é o nome disso aqui?\nComo é que chama a loja? Como chama a loja?\nTarja Branca , farmácia de manipulação\nÉ o lado de que que o senhor falou?\nDo atacadão drogacenter\nNome do senhor?\nBartolomeu\nBartolomeu?\nIsso\nA ocorrência foi registrada e encaminhada já pro quartel, você tem interesse de anotar o número? Ou não?\nNão, fica tranquilo, eu aguardo vocês aqui.\nTá, outra coisa, só a fim de orientação, se ele tiver tendo sangramento por dentro do nariz dele\naham\nvai pegar um pano, como teve sangramento externo também, não teve? Teve um corte?\nTeve, tem sangramento externo.\npega um pano limpo e seco coloca sobre esse local que foi cortado, faz uma pressão moderada, nem muito forte, nem muito fraca. Uma pressão moderada, ele inclina o rosto com a boca um pouquinho para cima, com quem está olhando para o teto, aí manda ele encostar a cabeça em uma cadeira pra pra não passar, e vai estar nessa posição aí até o bombeiro chegar. De preferência, fala para ele tentar respirar só pela boca.\nTá bom, tá bom, obrigado.\nNão ofereça água nem alimento para ele nesse período.\nTá bom.\nTá ok?\nTá bom, tá bom.\nSe mudar A situação dele retorna para a gente.\nBoa tarde.\nTá bom, obrigado.\nPor nada.",
+    "participacoes": [
+      {
+        "pessoa": "Bartolomeu",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Carlos (amigo/colega)",
+        "envolvimento": "Vítima"
+      },
+      {
+        "pessoa": "Silvestre",
+        "envolvimento": "Testemunha"
+      },
+      {
+        "pessoa": "Paulo",
+        "envolvimento": "Testemunha"
+      },
+      {
+        "pessoa": "Mauro",
+        "envolvimento": "Testemunha"
+      }
+    ],
+    "index": 11,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/12-trauma_na_cabeça.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Bombeiros emergência."
+      ],
+      [
+        "Solicitante",
+        "Bom dia, se você fala com o Bartolomeu aqui da Tarja Branca , eu tô com um amigo meu que bateu a cabeça, de levou uma pancada na cabeça aqui, é, entre o nariz, na verdade o olho. É com você do bombeiro, ou é Samu?"
+      ],
+      [
+        "Operador",
+        "Repete aí que a ligação não tá legal não. O que que aconteceu? Eu sei que se um colega seu..."
+      ],
+      [
+        "Solicitante",
+        "É, um colega meu que ele no trabalha, ele levou uma pancada, isso. Ele levou uma pancada."
+      ],
+      [
+        "Operador",
+        "Levou Uma pancada aonde?"
+      ],
+      [
+        "Solicitante",
+        "Na região entre o nariz e os olhos."
+      ],
+      [
+        "Operador",
+        "Aham, e tá sangrando?"
+      ],
+      [
+        "Solicitante",
+        "Ele tá tonto e ele levou um corte, né? Tá com um corte no nariz."
+      ],
+      [
+        "Operador",
+        "Tá, a pancada foi de quê? Como que foi?"
+      ],
+      [
+        "Solicitante",
+        "É uma máquina, ele foi mexer em uma máquina. E ela dá tipo um... Ela é tipo uma alavanca. Na hora que ela foi, ele levantou a cabeça e ela bateu na cabeça dele."
+      ],
+      [
+        "Operador",
+        "Dói pra caramba, viu?"
+      ],
+      [
+        "Solicitante",
+        "Isso, né? Sabe essa região que fica na metade, entre os olhos?"
+      ],
+      [
+        "Operador",
+        "Aham."
+      ],
+      [
+        "Solicitante",
+        "Foi nessa região."
+      ],
+      [
+        "Operador",
+        "É bom ir no hospital pra ver se não fraturou, né?"
+      ],
+      [
+        "Solicitante",
+        "Isso."
+      ],
+      [
+        "Operador",
+        "É a única parte do nariz que tem osso. É aqui com a gente mesmo, eu vou registrar a sua ocorrência."
+      ],
+      [
+        "Solicitante",
+        "Tá, tá bom. E aí, você quer o endereço?"
+      ],
+      [
+        "Operador",
+        "Só um minutinho, por gentileza, que eu vou pedindo e o senhor vai me falando. Falou?"
+      ],
+      [
+        "Solicitante",
+        "Tá bom, ok. Tem que pedir pra pressionar aí, tá?"
+      ],
+      [
+        "Solicitante",
+        "(Silvestre! )"
+      ],
+      [
+        "Outra Pessoa",
+        "(Avisou o Paulo lá já... Falou que é... Falou que é que não é o meu, tá vendo ele saindo, viu? Mauro! Mas você que é o meu, você é o meu amigo. Pressiona, pressiona, pressiona... Não tiro mais. Ó que eu peguei um dia na periquina.)"
+      ],
+      [
+        "Operador",
+        "É da Tarja Branca c? Obrigado."
+      ],
+      [
+        "Solicitante",
+        "Isso, da Tarja Branca c. Aqui é Q.S.A. 54, loja 91."
+      ],
+      [
+        "Operador",
+        "so um minuto"
+      ],
+      [
+        "Solicitante",
+        "A gente desce ele aqui pra sala aqui, aguarda vocês ou deixei aqui onde ele tá mesmo?"
+      ],
+      [
+        "Operador",
+        "É da Tarja Branca c."
+      ],
+      [
+        "Outra Pessoa",
+        "(O Tenente mandou eu voltar, vc não viu ali? O Tenente mandou eu voltar porque estava bombando aqui para ficar )"
+      ],
+      [
+        "Operador",
+        "O funcionário da Tarja Branca sofreu acidente. Foi na máquina, né?"
+      ],
+      [
+        "Solicitante",
+        "Isso, né?"
+      ],
+      [
+        "Operador",
+        "Na E máquina de serviço, né?"
+      ],
+      [
+        "Solicitante",
+        "Isso, exatamente. A pancada foi forte. Vou colocar ele lá na sala, tá? Ele tá se tremendo aqui, ele tá sentindo muita dor, né? Vou colocar ele aqui na sala, tá?"
+      ],
+      [
+        "Solicitante",
+        "(Vem, Carlos. Tá bom? Tira a coisa. Pega pro celular, mano )"
+      ],
+      [
+        "Operador",
+        "Ele sofreu lesão no nariz, né?"
+      ],
+      [
+        "Solicitante",
+        "Isso, exatamente. Na região entre os olhos. Tá sentindo muita dor O rapaz tá tremendo aqui"
+      ],
+      [
+        "Operador",
+        "Com sangramento, né?"
+      ],
+      [
+        "Solicitante",
+        "Isso, tá sangrando"
+      ],
+      [
+        "Operador",
+        "O endereço é Setor A.S.U.Q.S.A.11 Lote 21"
+      ],
+      [
+        "Solicitante",
+        "Isso, exatamente"
+      ],
+      [
+        "Operador",
+        "Tá aqui, CSB5 Lote 9"
+      ],
+      [
+        "Solicitante",
+        "Isso, exatamente"
+      ],
+      [
+        "Operador",
+        "Apartamento 603"
+      ],
+      [
+        "Solicitante",
+        "Q.S.A.54 QSA54 Loja 91"
+      ],
+      [
+        "Operador",
+        "Então já mudou esse..."
+      ],
+      [
+        "Solicitante",
+        "Isso"
+      ],
+      [
+        "Operador",
+        "Pega uma soltada, pode pressionar, por favor"
+      ],
+      [
+        "Operador",
+        "O seu CEP"
+      ],
+      [
+        "Solicitante",
+        "Isso ai é Taguatinga"
+      ],
+      [
+        "Solicitante",
+        "Isso O CEP é 72098732"
+      ],
+      [
+        "Operador",
+        "Não, o CEP não Fala o endereço, QS"
+      ],
+      [
+        "Solicitante",
+        "QSA54 Loja 91 Ao lado da... Como é o nome disso aqui?"
+      ],
+      [
+        "Operador",
+        "Como é que chama a loja? Como chama a loja?"
+      ],
+      [
+        "Solicitante",
+        "Tarja Branca , farmácia de manipulação"
+      ],
+      [
+        "Operador",
+        "É o lado de que que o senhor falou?"
+      ],
+      [
+        "Solicitante",
+        "Do atacadão drogacenter"
+      ],
+      [
+        "Operador",
+        "Nome do senhor?"
+      ],
+      [
+        "Solicitante",
+        "Bartolomeu"
+      ],
+      [
+        "Operador",
+        "Bartolomeu?"
+      ],
+      [
+        "Solicitante",
+        "Isso"
+      ],
+      [
+        "Operador",
+        "A ocorrência foi registrada e encaminhada já pro quartel, você tem interesse de anotar o número? Ou não?"
+      ],
+      [
+        "Solicitante",
+        "Não, fica tranquilo, eu aguardo vocês aqui."
+      ],
+      [
+        "Operador",
+        "Tá, outra coisa, só a fim de orientação, se ele tiver tendo sangramento por dentro do nariz dele"
+      ],
+      [
+        "Solicitante",
+        "aham"
+      ],
+      [
+        "Operador",
+        "vai pegar um pano, como teve sangramento externo também, não teve? Teve um corte?"
+      ],
+      [
+        "Solicitante",
+        "Teve, tem sangramento externo."
+      ],
+      [
+        "Operador",
+        "pega um pano limpo e seco coloca sobre esse local que foi cortado, faz uma pressão moderada, nem muito forte, nem muito fraca. Uma pressão moderada, ele inclina o rosto com a boca um pouquinho para cima, com quem está olhando para o teto, aí manda ele encostar a cabeça em uma cadeira pra pra não passar, e vai estar nessa posição aí até o bombeiro chegar. De preferência, fala para ele tentar respirar só pela boca."
+      ],
+      [
+        "Solicitante",
+        "Tá bom, tá bom, obrigado."
+      ],
+      [
+        "Operador",
+        "Não ofereça água nem alimento para ele nesse período."
+      ],
+      [
+        "Solicitante",
+        "Tá bom."
+      ],
+      [
+        "Operador",
+        "Tá ok?"
+      ],
+      [
+        "Solicitante",
+        "Tá bom, tá bom."
+      ],
+      [
+        "Operador",
+        "Se mudar A situação dele retorna para a gente."
+      ],
+      [
+        "Operador",
+        "Boa tarde."
+      ],
+      [
+        "Solicitante",
+        "Tá bom, obrigado."
+      ],
+      [
+        "Operador",
+        "Por nada."
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "Praça Constinopolitana, CEF Constinopolitana, Núcleo Bandeiras",
+        "desc_tipo": "rua_referencia_bairro",
+        "rua": "Praça Constinopolitana",
+        "numero": "",
+        "bairro": "Núcleo Bandeiras",
+        "cidade": "",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "CEF Constinopolitana",
+        "ref_endereco_completo": "Praça Constinopolitana, Núcleo Bandeiras",
+        "ref_tipos": [
+          "school",
+          "point_of_interest",
+          "establishment"
+        ],
+        "ref_distancia": 0,
+        "complemento": ""
+      },
+      "Natureza": {
+        "Natureza": "Emergência - Traumas Diversos",
+        "Prioridade": "Média",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Carlos",
+      "Idade": null,
+      "Genero": "H",
+      "Numero": "98756-0098",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 3
+    },
+    "roteiro": "Bombeiro, boa tarde\n\nBoa tarde, eu acabei de falar contigo ?\n\nNão, não foi comigo não Qual que é, qual que é ...(incompreensível) ?\n\nAh, o celular está ali Olha só, é porque a gente está com um acidente Aqui numa escola constinopolitana núcleo Bandeirante.\n\nAham.\n\nOnde a menina, é Acidentalmente um garoto Fechou o dedo de uma menina na porta Sabe, na dobradiça, na altura\n\nEntendi\n\nE eu acho que deu um esmagamento na primeira falange Do dedo indicador direito\n\nEntendi, perai so...\n\nPrecisava da...\n\nO senhor ligou agora há pouco, foi?\n\nLiguei agora há pouco, falei com alguém aí\n\nEntendi, aí eles falaram que já estava enviando alguma coisa? o que que...\n\nNão, falaram que era para ligar para eu pedir por esse número Porque eu estava pedindo pelo 190\n\nAh, entendi, não, é pelo 190 realmente Então um aluno fechou o...\n\nO dedo de uma estudante, sem querer, acidentalmente, né? Na hora do intervalo, saindo, a porta foi abrir A garota tava com a porta, especialmente na altura da dobradiça E aí deu um esmagamento no dedo indicador Aí saiu o sangue pra caramba E eu tive a impressão que dava pra ver o osso do da pontinha do dedo\n\nEntendi, então suspeita de fraturas expostas Qual que é a idade da menina?\n\nAcho que tem 12 anos\n\nuhum, ela não...(incompreensível)\n\nO pai... Não, ela diz que tá ardendo muito E a gente botou um... A gente tentou estancar o sangue E parou um pouco de sangrar, entendeu?\n\nEntendi Então sangrou bastante, pelo que vocês falaram\n\nÉ, sangrou bastante no início\n\nMas o dedo é tão pequenininho, tão pequeno O dedo, acho que não tem muito sangue Na ponta do dedo Mas acho que deu uma fratura Na ponta do dedo\n\nÉ Centro de Ensino Fundamental Constinopolitana\n\nÉ, Centro de Ensino Fundamental Constinopolitana Fica na Praça Constinopolitana, no Núcleo Bandeiras\n\nPerdão, pode falar novamente O endereço completo, por gentileza?\n\nÉ CEF Constinopolitana\n\nConstinopolitana\n\nQue fica na Praça Constinopolitana, no Núcleo Bandeiras.\n\nNa Praça Constinopolitana, no Núcleo Bandeiras. Tá bom, não tem ponto de referência não, mas é fácil de achar.\n\nÉ a praça o ponto de referência. O bairro é Constinopolitana, a praça é Constinopolitana a escola é Constinopolitana.\n\nEntendi.\n\nÉ uma escola amarela.\n\nComo que é seu nome?\n\nCarlos.\n\nCarlos? Você é o diretor?\n\nSou o vice.\n\nVice-diretor? Deixa eu te falar, esse número que eu tô falando é o 987-56-0098?\n\nIsso.\n\nDeixa eu te falar, Carlos. Por gentileza, fica com o celular perto aí, porque provavelmente a guarnição da viatura pode ligar para você para pedir mais alguma informação.\n\nTá bom.\n\nTa bom?\n\nTá joia.\n\nEu posso pedir para o pai... O pai está a caminho. De Arararu para cá. Eu posso pedir para o pai esperar então a viatura?\n\nBem, assim, pede para ele continuar o caminho. Se eles não chegarem a tempo, aí quando a viatura for deslocar com a criança, aí o senhor liga para o pai e pede para ele ir para onde for.\n\nTá bom, então.\n\nPor enquanto, enquanto deixa aí Por enquanto deixa o pai é dirigindo até aí\n\nTá bom, obrigado\n\nEu que agradeço\n\nTchau",
+    "participacoes": [
+      {
+        "pessoa": "Carlos (Vice-diretor)",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Menina (Estudante, 12 anos)",
+        "envolvimento": "Vítima"
+      },
+      {
+        "pessoa": "Garoto (Aluno)",
+        "envolvimento": "Outro"
+      },
+      {
+        "pessoa": "Pai da vítima",
+        "envolvimento": "Outro"
+      }
+    ],
+    "index": 12,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/13-trauma_no_dedo_1.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Bombeiro, boa tarde"
+      ],
+      [
+        "Solicitante",
+        "Boa tarde, eu acabei de falar contigo ?"
+      ],
+      [
+        "Operador",
+        "Não, não foi comigo não Qual que é, qual que é ...(incompreensível) ?"
+      ],
+      [
+        "Solicitante",
+        "Ah, o celular está ali Olha só, é porque a gente está com um acidente Aqui numa escola constinopolitana núcleo Bandeirante."
+      ],
+      [
+        "Operador",
+        "Aham."
+      ],
+      [
+        "Solicitante",
+        "Onde a menina, é Acidentalmente um garoto Fechou o dedo de uma menina na porta Sabe, na dobradiça, na altura"
+      ],
+      [
+        "Operador",
+        "Entendi"
+      ],
+      [
+        "Solicitante",
+        "E eu acho que deu um esmagamento na primeira falange Do dedo indicador direito"
+      ],
+      [
+        "Operador",
+        "Entendi, perai so..."
+      ],
+      [
+        "Solicitante",
+        "Precisava da..."
+      ],
+      [
+        "Operador",
+        "O senhor ligou agora há pouco, foi?"
+      ],
+      [
+        "Solicitante",
+        "Liguei agora há pouco, falei com alguém aí"
+      ],
+      [
+        "Operador",
+        "Entendi, aí eles falaram que já estava enviando alguma coisa? o que que..."
+      ],
+      [
+        "Solicitante",
+        "Não, falaram que era para ligar para eu pedir por esse número Porque eu estava pedindo pelo 190"
+      ],
+      [
+        "Operador",
+        "Ah, entendi, não, é pelo 190 realmente Então um aluno fechou o..."
+      ],
+      [
+        "Solicitante",
+        "O dedo de uma estudante, sem querer, acidentalmente, né? Na hora do intervalo, saindo, a porta foi abrir A garota tava com a porta, especialmente na altura da dobradiça E aí deu um esmagamento no dedo indicador Aí saiu o sangue pra caramba E eu tive a impressão que dava pra ver o osso do da pontinha do dedo"
+      ],
+      [
+        "Operador",
+        "Entendi, então suspeita de fraturas expostas Qual que é a idade da menina?"
+      ],
+      [
+        "Solicitante",
+        "Acho que tem 12 anos"
+      ],
+      [
+        "Operador",
+        "uhum, ela não...(incompreensível)"
+      ],
+      [
+        "Solicitante",
+        "O pai... Não, ela diz que tá ardendo muito E a gente botou um... A gente tentou estancar o sangue E parou um pouco de sangrar, entendeu?"
+      ],
+      [
+        "Operador",
+        "Entendi Então sangrou bastante, pelo que vocês falaram"
+      ],
+      [
+        "Solicitante",
+        "É, sangrou bastante no início"
+      ],
+      [
+        "Solicitante",
+        "Mas o dedo é tão pequenininho, tão pequeno O dedo, acho que não tem muito sangue Na ponta do dedo Mas acho que deu uma fratura Na ponta do dedo"
+      ],
+      [
+        "Operador",
+        "É Centro de Ensino Fundamental Constinopolitana"
+      ],
+      [
+        "Solicitante",
+        "É, Centro de Ensino Fundamental Constinopolitana Fica na Praça Constinopolitana, no Núcleo Bandeiras"
+      ],
+      [
+        "Operador",
+        "Perdão, pode falar novamente O endereço completo, por gentileza?"
+      ],
+      [
+        "Solicitante",
+        "É CEF Constinopolitana"
+      ],
+      [
+        "Operador",
+        "Constinopolitana"
+      ],
+      [
+        "Solicitante",
+        "Que fica na Praça Constinopolitana, no Núcleo Bandeiras."
+      ],
+      [
+        "Operador",
+        "Na Praça Constinopolitana, no Núcleo Bandeiras. Tá bom, não tem ponto de referência não, mas é fácil de achar."
+      ],
+      [
+        "Solicitante",
+        "É a praça o ponto de referência. O bairro é Constinopolitana, a praça é Constinopolitana a escola é Constinopolitana."
+      ],
+      [
+        "Operador",
+        "Entendi."
+      ],
+      [
+        "Solicitante",
+        "É uma escola amarela."
+      ],
+      [
+        "Operador",
+        "Como que é seu name?"
+      ],
+      [
+        "Solicitante",
+        "Carlos."
+      ],
+      [
+        "Operador",
+        "Carlos? Você é o diretor?"
+      ],
+      [
+        "Solicitante",
+        "Sou o vice."
+      ],
+      [
+        "Operador",
+        "Vice-diretor? Deixa eu te falar, esse número que eu tô falando é o 987-56-0098?"
+      ],
+      [
+        "Solicitante",
+        "Isso."
+      ],
+      [
+        "Operador",
+        "Deixa eu te falar, Carlos. Por gentileza, fica com o celular perto aí, porque provavelmente a guarnição da viatura pode ligar para você para pedir mais alguma informação."
+      ],
+      [
+        "Solicitante",
+        "Tá bom."
+      ],
+      [
+        "Operador",
+        "Ta bom?"
+      ],
+      [
+        "Solicitante",
+        "Tá joia."
+      ],
+      [
+        "Solicitante",
+        "Eu posso pedir para o pai... O pai está a caminho. De Arararu para cá. Eu posso pedir para o pai esperar então a viatura?"
+      ],
+      [
+        "Operador",
+        "Bem, assim, pede para ele continuar o caminho. Se eles não chegarem a tempo, aí quando a viatura for deslocar com a criança, aí o senhor liga para o pai e pede para ele ir para onde for."
+      ],
+      [
+        "Solicitante",
+        "Tá bom, então."
+      ],
+      [
+        "Operador",
+        "Por enquanto, enquanto deixa aí Por enquanto deixa o pai é dirigindo até aí"
+      ],
+      [
+        "Solicitante",
+        "Tá bom, obrigado"
+      ],
+      [
+        "Operador",
+        "Eu que agradeço"
+      ],
+      [
+        "Solicitante",
+        "Tchau"
+      ]
+    ]
+  },
+  {
+    "Emergencia": {
+      "Endereco": {
+        "descricao": "conjunto N, casa 203. QN 40",
+        "desc_tipo": "rua_numero_bairro",
+        "rua": "Conjunto N",
+        "numero": "",
+        "bairro": "QN 40",
+        "cidade": "",
+        "estado": "",
+        "CEP": "",
+        "coords": [
+          null,
+          null
+        ],
+        "ref_name": "Esquina dos pães",
+        "ref_endereco_completo": "Na quadra da Esquina dos pães",
+        "ref_tipos": [
+          "bakery",
+          "store",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "ref_distancia": 0,
+        "complemento": "Casa 203"
+      },
+      "Natureza": {
+        "Natureza": "Vazamento de Gás",
+        "Prioridade": "Média",
+        "TiposAgencia": "CdBM",
+        "Descrição": ""
+      },
+      "Duração da Ligacao (Minutos)": null,
+      "Hora": ""
+    },
+    "Perfil do Solicitante": {
+      "Nome Solicitante": "Anne",
+      "Idade": null,
+      "Genero": "F",
+      "Numero": "",
+      "Instrucao": "",
+      "Nível de Desespero/Estresse/Medo (0 a 10)": 5
+    },
+    "roteiro": "Bombeiros e emergência\n\nOi, boa noite\n\nboa noite\n\nMoça, o gás aqui de casa Começou a vazar\n\nCerto\n\nA cozinha encheu De fumaça A gente conseguiu tirar o gás Só que o gás tá vazando, a gente tá com muito medo de explodir\n\nCerto, o gás tá vazando Ele tá onde agora?\n\nEle tá lá fora, a gente tá dentro de casa A gente colocou o gás lá fora Só que a gente tá com medo de explodir Tem duas crianças dentro da casa\n\nO gás mesmo, ele não vai explodir, porque o botijão ele é muito resistente. O que pode acontecer é esse vazamento, né, intoxicar e tudo mais. Então, realmente foi prudente os senhores deixarem do lado de fora pra esse gás ir soltando, sabe? Eu vou fazer aqui o registro só pra uma guarnição e aí verificar a situação, tá bom?\n\nTá bom, então.\n\nQual é o endereço?\n\nÉ QN40, conjunto N, caso 203.\n\nCerto. Tem algum ponto de referência?\n\nÉ a segunda casa do lado de baixo, na quadra da esquina dos pães.\n\nSegunda casa do?\n\nDo lado de baixo.\n\nDo lado de baixo. Do lado de baixo do quê?\n\né, Do lado de baixo na quadra, esquina dos pães.\n\nEsquina dos pães. Tá. E aí, qual o nome da senhora?\n\nEu me chamo Anne.\n\nAh, senhora Anne. Não Não acenda nenhum isqueiro, nem nada, tá? nessa... tenta não ligar e desligar a luz também, interruptores, essas coisas.\n\nTa ótimo.\n\nnão liga nenhum eletrodoméstico até esse gás ter dissipado, tá?\n\ntá bom, então\n\né, eu vou só informar aqui que vocês foram trocar, né?\n\nnós trocamos o gás hoje cedo eu não tava em casa eu acabei de chegar do com serviço não tava vazando aí a minha filha foi, eu cheguei minha filha foi na cozinha quando ela chegou na cozinha, a gente tava estúpida de fumaça. E o gás vazando.\n\nO gás cheio de fumaça?\n\nO gás vazando, né? Cheio daquela nebrina de gás vazando.\n\nMas essa fumaça que tava aí na casa dos senhores, é é fumaça do botijão ou é fumaça de incêndio, não, né?\n\nÉ fumaça do botijão.\n\nAh, tá. Só um instante, que eu tô terminando aqui, tá bom?\n\nTá bom.\n\nTá certo. Fiz aqui o registro, é só aguardar, tá bom?\n\nTá bom, então. Muito obrigada.\n\nObrigada, senhora. Boa noite. Melhoras.\n\nBoa noite.",
+    "participacoes": [
+      {
+        "pessoa": "Anne",
+        "envolvimento": "Comunicante"
+      },
+      {
+        "pessoa": "Filha de Anne",
+        "envolvimento": "Testemunha"
+      },
+      {
+        "pessoa": "Crianças",
+        "envolvimento": "Testemunha"
+      }
+    ],
+    "index": 13,
+    "VozSolicitante": "",
+    "VozOperador": "",
+    "Audio": "generated/equipe_hermes-09_2025/gravacao_asterisq/14-vazamento_de_glp.wav",
+    "Roteiro Segmentado": [
+      [
+        "Operador",
+        "Bombeiros e emergência"
+      ],
+      [
+        "Solicitante",
+        "Oi, boa noite"
+      ],
+      [
+        "Operador",
+        "boa noite"
+      ],
+      [
+        "Solicitante",
+        "Moça, o gás aqui de casa Começou a vazar"
+      ],
+      [
+        "Operador",
+        "Certo"
+      ],
+      [
+        "Solicitante",
+        "A cozinha encheu De fumaça A gente conseguiu tirar o gás Só que o gás tá vazando, a gente tá com muito medo de explodir"
+      ],
+      [
+        "Operador",
+        "Certo, o gás tá vazando Ele tá onde agora?"
+      ],
+      [
+        "Solicitante",
+        "Ele tá lá fora, a gente tá dentro de casa A gente colocou o gás lá fora Só que a gente tá com medo de explodir Tem duas crianças dentro da casa"
+      ],
+      [
+        "Operador",
+        "O gás mesmo, ele não vai explodir, porque o botijão ele é muito resistente. O que pode acontecer é esse vazamento, né, intoxicar e tudo mais. Então, realmente foi prudente os senhores deixarem do lado de fora pra esse gás ir soltando, sabe? Eu vou fazer aqui o registro só pra uma guarnição e aí verificar a situação, tá bom?"
+      ],
+      [
+        "Solicitante",
+        "Tá bom, então."
+      ],
+      [
+        "Operador",
+        "Qual é o endereço?"
+      ],
+      [
+        "Solicitante",
+        "É QN40, conjunto N, caso 203."
+      ],
+      [
+        "Operador",
+        "Certo. Tem algum ponto de referência?"
+      ],
+      [
+        "Solicitante",
+        "É a segunda casa do lado de baixo, na quadra da esquina dos pães."
+      ],
+      [
+        "Operador",
+        "Segunda casa do?"
+      ],
+      [
+        "Solicitante",
+        "Do lado de baixo."
+      ],
+      [
+        "Operador",
+        "Do lado de baixo. Do lado de baixo do quê?"
+      ],
+      [
+        "Solicitante",
+        "é, Do lado de baixo na quadra, esquina dos pães."
+      ],
+      [
+        "Operador",
+        "Esquina dos pães. Tá. E aí, qual o nome da senhora?"
+      ],
+      [
+        "Solicitante",
+        "Eu me chamo Anne."
+      ],
+      [
+        "Operador",
+        "Ah, senhora Anne. Não Não acenda nenhum isqueiro, nem nada, tá? nessa... tenta não ligar e desligar a luz também, interruptores, essas coisas."
+      ],
+      [
+        "Solicitante",
+        "Ta ótimo."
+      ],
+      [
+        "Operador",
+        "não liga nenhum eletrodoméstico até esse gás ter dissipado, tá?"
+      ],
+      [
+        "Solicitante",
+        "tá bom, então"
+      ],
+      [
+        "Operador",
+        "é, eu vou só informar aqui que vocês foram trocar, né?"
+      ],
+      [
+        "Solicitante",
+        "nós trocamos o gás hoje cedo eu não tava em casa eu acabei de chegar do com serviço não tava vazando aí a minha filha foi, eu cheguei minha filha foi na cozinha quando ela chegou na cozinha, a gente tava estúpida de fumaça. E o gás vazando."
+      ],
+      [
+        "Operador",
+        "O gás cheio de fumaça?"
+      ],
+      [
+        "Solicitante",
+        "O gás vazando, né? Cheio daquela nebrina de gás vazando."
+      ],
+      [
+        "Operador",
+        "Mas essa fumaça que tava aí na casa dos senhores, é é fumaça do botijão ou é fumaça de incêndio, não, né?"
+      ],
+      [
+        "Solicitante",
+        "É fumaça do botijão."
+      ],
+      [
+        "Operador",
+        "Ah, tá. Só um instante, que eu tô terminando aqui, tá bom?"
+      ],
+      [
+        "Solicitante",
+        "Tá bom."
+      ],
+      [
+        "Operador",
+        "Tá certo. Fiz aqui o registro, é só aguardar, tá bom?"
+      ],
+      [
+        "Solicitante",
+        "Tá bom, então. Muito obrigada."
+      ],
+      [
+        "Operador",
+        "Obrigada, senhora. Boa noite. Melhoras."
+      ],
+      [
+        "Solicitante",
+        "Boa noite."
+      ]
+    ]
+  }
+]

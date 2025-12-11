@@ -1,0 +1,16 @@
+ID;nome;anotações
+1;acidente com moto;Quase perfeito, baixo nível de eco no áudio do solicitante (michell)
+2;atendimento OVACE;Perfeito
+3;atropelamento de pessoa;Eco pequeno no áudio do solicitante (rafaela)
+4;captura de inseto;Perfeito
+5;convulsão;Perfeito
+6;ferimento por arma branca;Perfeito
+7;incêndio florestal;Perfeito
+8;;Sem gravação
+9;;Sem gravação
+10;queda de árvore;Perfeito
+11;surto psicótico;Perfeito
+12;trauma na cabeça;Perfeito
+13;trauma no dedo;Muito eco no áudio do solicitante (pitágoras)
+14;vazamento de glp;Perfeito
+15;vitima de desmaio;Sem gravação

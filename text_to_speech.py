@@ -269,6 +269,14 @@ def gerar_para_dataset(dataset_dir):
             emergencia['AudioGemini'] = f'{gemini_speech_dir}/{index}.wav'
             emergencia['Roteiro Segmentado'] = segmentar_roteiro(emergencia['roteiro'])
         json.dump(dataset, open(com_voz_path, 'w'), indent=4, ensure_ascii=False)
+    else:
+        #Sincronizar, caso o original tenha informações filtradas que ainda ñ chegaram no 'com_voz'
+        dataset_com_voz = json.load(open(com_voz_path, 'r'))
+        for e1, e2 in zip(dataset, dataset_com_voz):
+            assert e1['index'] == e2['index']
+            for key in ['participacoes', 'Perfil do Solicitante', 'Emergencia']:
+                e2[key] = e1[key]
+        json.dump(dataset_com_voz, open(com_voz_path, 'w'), indent=4, ensure_ascii=False)
 
     dataset = json.load(open(com_voz_path, 'r'))
 
@@ -292,7 +300,7 @@ def gerar_para_dataset(dataset_dir):
     with Pool(12) as pool:
         results = pool.map(generate_speech_gemini, gemini_args)
 
-    audios_made = 0
+    '''audios_made = 0
     azure_args = []
     for emergencia in dataset:
         index = emergencia['index']
@@ -315,7 +323,7 @@ def gerar_para_dataset(dataset_dir):
     
     print(com_voz_path, 'terá', len(azure_args), 'audios novos gerados')
     with Pool(12) as pool:
-        results = pool.map(generate_speech_azure, azure_args)
+        results = pool.map(generate_speech_azure, azure_args)'''
 
 if __name__ == '__main__':
     generated_dir = 'generated'

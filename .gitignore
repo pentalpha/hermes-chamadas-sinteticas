@@ -1,5 +1,6 @@
 .fuse_hidden*
 generated/enderecos_brasil_with_ref_points.json
+similarities_fuzzy_partial_ratio_aln.xlsx
 generated/o1/azure_speech/tmp/*
 *.parquet
 *.mp3

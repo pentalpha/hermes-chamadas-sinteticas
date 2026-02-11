@@ -10,7 +10,17 @@ Todas as emergências aqui tratam de pessoas fictícias em situações fictícia
 O dataset final está hospedado no portal HuggingFace: [pitagoras-alves/fake-emergencies-br](https://huggingface.co/datasets/pitagoras-alves/fake-emergencies-br).
 
 ## Geração dos datasets
+
+
+### Instalação do ambiente
+
 ```
+conda env create -f dataset_generation.yml
+```
+
+### Pipeline de geração
+```
+conda activate dataset_generation
 #Exportar chave de API do google maps ou colocar em um arquivo '.env'
 $ export GOOGLE_API_KEY=<google_maps_key>
 $ python get_ref_points.py
@@ -20,6 +30,8 @@ $ python main.py gemini3 100 Distrito_Federal
 $ python fix_missing_infos.py
 $ python text_to_speech.py
 $ python make_dataset.py
+$ python classify_emergencies.py
+$ python upload_dataset.py
 ```
 
 ## Detalhes
